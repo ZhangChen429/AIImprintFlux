@@ -2,3 +2,6 @@
 	path = PiAgent/upstream
 	url = https://github.com/earendil-works/pi.git
 	branch = stable
+[submodule "REA"]
+	path = REA
+	url = https://github.com/morluto/rea.git
