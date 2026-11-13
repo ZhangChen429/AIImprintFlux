@@ -5,3 +5,6 @@
 [submodule "REA"]
 	path = REA
 	url = https://github.com/morluto/rea.git
+[submodule "YoutubeTool"]
+	path = YoutubeTool
+	url = https://github.com/ZhangChen429/YoutubeTool.git
