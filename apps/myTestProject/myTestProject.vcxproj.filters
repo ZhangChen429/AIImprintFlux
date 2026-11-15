@@ -1,0 +1,2634 @@
+﻿<?xml version="1.0"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<ItemGroup>
+		<ClCompile Include="src\ofApp.cpp">
+			<Filter>src</Filter>
+		</ClCompile>
+		<ClCompile Include="src\main.cpp">
+			<Filter>src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpAnimation.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpAnimationMixer.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpBone.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpBounds.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpMesh.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpNode.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpScene.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpSkeleton.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpTexture.cpp">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcAnimKeyCollection.cpp">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcBone.cpp">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcMesh.cpp">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcNode.cpp">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcScene.cpp">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpAnimation.cpp">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpMeshHelper.cpp">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpModelLoader.cpp">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpTexture.cpp">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxBaseGui.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxButton.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxColorPicker.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxGuiGroup.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxInputField.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxLabel.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxPanel.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxSlider.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxSliderGroup.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxGui\src\ofxToggle.cpp">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxNetworkUtils.cpp">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxTCPClient.cpp">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxTCPManager.cpp">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxTCPServer.cpp">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxUDPManager.cpp">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvColorImage.cpp">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvContourFinder.cpp">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvFloatImage.cpp">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvGrayscaleImage.cpp">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvHaarFinder.cpp">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvImage.cpp">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvShortImage.cpp">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvg.cpp">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgCss.cpp">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgElements.cpp">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgFontBook.cpp">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgGroup.cpp">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgUtils.cpp">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClCompile>
+	</ItemGroup>
+	<ItemGroup>
+		<Filter Include="src">
+			<UniqueIdentifier>{d8374175-7454-4a24-b08a-aac121d3ad6f}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons">
+			<UniqueIdentifier>{43115371--BFD-D-4B-B4-B-F35-AE452500DF91}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimp">
+			<UniqueIdentifier>{E00A12F5--BE6-A-41-7F-B-DCE-FBE902869ED3}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimp\src">
+			<UniqueIdentifier>{8B1AEE03--104-A-4B-37-9-AD1-F4C636F72720}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimp\src\Source">
+			<UniqueIdentifier>{295A2E77--E2D-7-45-F1-A-E72-E74971657411}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader">
+			<UniqueIdentifier>{9DFFD72D--5BC-1-4A-79-A-991-AD7FB394F699}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\libs">
+			<UniqueIdentifier>{AF392614--7AE-5-4B-CB-8-09D-1C6137351852}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\libs\assimp">
+			<UniqueIdentifier>{2F90DF12--958-2-49-C1-9-74B-665FC7B5A965}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\libs\assimp\include">
+			<UniqueIdentifier>{B5379F4B--C0F-E-4C-FD-9-200-EDFEBFE435DD}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\libs\assimp\include\assimp">
+			<UniqueIdentifier>{AEAD91B0--B3D-4-4F-C9-A-5C7-62FC3108AB1B}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler">
+			<UniqueIdentifier>{3B9FADBE--C60-2-49-44-B-AC7-1FEE05250657}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port">
+			<UniqueIdentifier>{0035E456--335-E-44-83-9-458-B89EB5BE6E92}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI">
+			<UniqueIdentifier>{D7B55935--ABC-8-49-78-A-7D3-CA7AE7B6218A}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxAssimpModelLoader\src">
+			<UniqueIdentifier>{6E34052E--793-5-40-CC-9-C02-1407B618C2F6}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxGui">
+			<UniqueIdentifier>{933452C2--EBC-C-4C-83-A-FA0-39BB79559125}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxGui\src">
+			<UniqueIdentifier>{34979016--025-5-48-5B-9-E78-FD425D64295A}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxNetwork">
+			<UniqueIdentifier>{91638772--1DF-D-4B-48-A-C6F-67D84E2E8174}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxNetwork\src">
+			<UniqueIdentifier>{D89F0521--A6E-8-47-97-9-0D7-CF873CA6EBE3}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv">
+			<UniqueIdentifier>{13DDBC4E--797-C-40-56-A-50A-DF44E9FE9DE3}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\src">
+			<UniqueIdentifier>{E5467D66--669-0-45-B1-8-A14-684E246BD5E5}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs">
+			<UniqueIdentifier>{9830B468--BD6-1-44-DC-8-388-A41025E6182F}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv">
+			<UniqueIdentifier>{A813A82E--F8A-7-41-72-A-E75-C0DF8541DBAF}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include">
+			<UniqueIdentifier>{467EA540--2B7-B-4A-13-8-158-265D133C23A5}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2">
+			<UniqueIdentifier>{FEC82E9C--73F-B-4D-8C-A-8CF-0B55C2CEB9FE}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\aruco">
+			<UniqueIdentifier>{96B46C8D--939-B-4B-7A-9-258-69D66624DDA9}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired">
+			<UniqueIdentifier>{42B2BD22--95E-B-44-D8-A-E8A-1D6060099380}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\calib3d">
+			<UniqueIdentifier>{0D61D2E9--180-B-41-5D-8-AB6-A0551CCFE657}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core">
+			<UniqueIdentifier>{008D8A12--7BC-F-46-5E-A-B4D-409361498887}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda">
+			<UniqueIdentifier>{FE50AE21--657-7-4C-86-A-5FF-9594E48C5484}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail">
+			<UniqueIdentifier>{93150A60--D33-9-49-79-8-68A-9C17383128E6}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\detail">
+			<UniqueIdentifier>{A444BA69--73C-7-41-A7-B-E79-EB5B67A68A7B}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal">
+			<UniqueIdentifier>{738C6F45--1E0-9-43-34-B-514-F2E14D3AE8F6}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl">
+			<UniqueIdentifier>{F0C547C0--4CC-C-4B-0E-8-D65-16058A2E3075}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime">
+			<UniqueIdentifier>{48810FE8--926-1-46-73-8-6DA-3DA1D2ECFD18}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated">
+			<UniqueIdentifier>{A93DE164--2CD-8-40-9A-B-970-A6BBDFC0EAA7}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel">
+			<UniqueIdentifier>{18529615--A87-1-42-65-A-C55-EFC9CB75171F}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel\backend">
+			<UniqueIdentifier>{35388042--861-B-4C-3D-9-BC7-FDD004048CC7}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils">
+			<UniqueIdentifier>{EC3EEE34--228-E-4F-EB-B-273-8E352E40E4AA}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\datasets">
+			<UniqueIdentifier>{C42B08B0--08B-9-44-87-8-75F-5530773532D7}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\dnn">
+			<UniqueIdentifier>{41F16724--A91-4-4D-59-8-4B4-75D738FBCC4A}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\utils">
+			<UniqueIdentifier>{398DC6E6--9F3-9-4C-6E-B-6BB-371D88589EAF}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\face">
+			<UniqueIdentifier>{377A312E--0D6-D-49-BB-B-C16-C1E70DCE74F1}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\features2d">
+			<UniqueIdentifier>{20D06FE1--DDC-8-4B-2F-B-651-45465C617CD7}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\features2d\hal">
+			<UniqueIdentifier>{7119C96D--ED8-E-44-99-9-08A-AEE66EEAF2FC}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\flann">
+			<UniqueIdentifier>{3C07FAC5--97C-2-47-73-9-6A9-1F1EA870E916}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy">
+			<UniqueIdentifier>{4FA2E70E--074-7-4E-4C-B-7A0-0AA3BFEEABAF}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs">
+			<UniqueIdentifier>{AA636CF9--780-4-4A-2A-9-537-5E88BF2E7EE9}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs\legacy">
+			<UniqueIdentifier>{48D7FFED--984-D-4A-73-B-DB3-59B93F4A5F96}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc">
+			<UniqueIdentifier>{0985D75F--DAF-D-40-63-A-584-27D6C7DE6B42}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\detail">
+			<UniqueIdentifier>{BD783F9B--BAC-6-43-17-9-25C-6802CCB4C843}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\hal">
+			<UniqueIdentifier>{9FD6E5AA--BE8-4-4D-5E-A-23A-92E2B291918B}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash">
+			<UniqueIdentifier>{F021A417--F29-5-4D-22-B-A3C-8E99D3072ABC}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\line_descriptor">
+			<UniqueIdentifier>{545E9B35--73E-4-45-B5-8-D64-9134B8157CF5}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\mcc">
+			<UniqueIdentifier>{47449F43--339-0-46-57-9-970-C995B38ACA94}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\ml">
+			<UniqueIdentifier>{E5D5358C--F94-7-43-AB-A-289-8FDBD706CEF5}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect">
+			<UniqueIdentifier>{BB621AAD--926-0-44-93-B-D33-D0730F956509}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\optflow">
+			<UniqueIdentifier>{C135789A--5CA-7-41-0B-B-2C2-0643BE2C64D1}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\phase_unwrapping">
+			<UniqueIdentifier>{0386DCA8--565-9-4B-F8-9-512-338B94E06D1A}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\photo">
+			<UniqueIdentifier>{0A1E4E3C--C73-E-46-75-B-7D0-8D1E5ECB5AA8}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\photo\legacy">
+			<UniqueIdentifier>{8B389D5C--D00-5-42-F9-8-FC2-5EB98930DD76}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\quality">
+			<UniqueIdentifier>{5C193F73--BD1-B-4A-DC-9-D3C-3F1C6FDE4087}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\reg">
+			<UniqueIdentifier>{7747E29D--875-D-4C-B4-9-8B5-9593A80D6F0B}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd">
+			<UniqueIdentifier>{A40708B9--D97-6-44-7A-8-BC3-BEC32334E152}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\detail">
+			<UniqueIdentifier>{9561A5B8--5D0-D-47-7B-A-BA9-F1C3E80A85CC}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\saliency">
+			<UniqueIdentifier>{35D4D047--406-D-49-45-B-CD1-F297AD93CE9B}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\shape">
+			<UniqueIdentifier>{7C3046DC--ABB-7-4A-2F-A-3C3-CD63DB5C9CF2}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\signal">
+			<UniqueIdentifier>{52489E27--285-1-44-78-9-48F-90B3ED33E94E}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\stereo">
+			<UniqueIdentifier>{5064B881--FE9-4-45-D0-B-3B1-74373F13647D}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\stitching">
+			<UniqueIdentifier>{EC66BDED--28A-D-46-BB-8-00A-B10DAD6EBF56}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail">
+			<UniqueIdentifier>{4968070E--B5C-9-47-0F-A-2B5-9625CB4E6D19}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light">
+			<UniqueIdentifier>{0ECF2B27--C8D-0-44-3C-8-39F-854E7633A57B}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\superres">
+			<UniqueIdentifier>{D6A7EB7C--A77-2-4A-43-B-242-E3271EABECA2}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching">
+			<UniqueIdentifier>{13D68B4C--8C2-3-4A-E2-8-4D6-43228429456C}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\text">
+			<UniqueIdentifier>{FADC9AC9--65F-8-40-58-A-F78-0DB6DF931F01}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\tracking">
+			<UniqueIdentifier>{4498BB23--B47-B-40-F4-B-BA9-5DEF76C1B725}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\video">
+			<UniqueIdentifier>{917B50C5--944-D-44-9D-A-0B5-D7ED990FBD6F}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\video\detail">
+			<UniqueIdentifier>{274ABD1B--5FC-2-4C-5C-9-320-1594354D0359}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\video\legacy">
+			<UniqueIdentifier>{E90E5F3E--744-8-41-C3-9-EB9-C03E1C67C5B7}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\videoio">
+			<UniqueIdentifier>{0E1ED04C--3CA-B-47-FA-8-3A8-038BC3DA87E4}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\videoio\legacy">
+			<UniqueIdentifier>{3288BE78--952-6-4D-24-9-287-85AFE30EA419}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\videostab">
+			<UniqueIdentifier>{690007C7--12F-F-44-37-A-181-1BACF2CE78DD}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\xfeatures2d">
+			<UniqueIdentifier>{FDAABE88--B03-A-44-38-A-08A-8D75051FD34A}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc">
+			<UniqueIdentifier>{510B79D1--A8C-6-40-F1-9-DB2-5D1F36E1071A}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto">
+			<UniqueIdentifier>{C386866F--FC6-B-48-95-B-009-73C2A844524D}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg">
+			<UniqueIdentifier>{A020EF24--2FF-7-48-A3-9-517-B485801BEDC2}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg\src">
+			<UniqueIdentifier>{D1293BC9--4CC-A-48-7D-B-45A-6A1919353979}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg\libs">
+			<UniqueIdentifier>{FD3E224C--AA6-0-49-CF-8-13A-235E2D164A70}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg\libs\libxml2">
+			<UniqueIdentifier>{83C5A971--DFE-5-4A-A4-8-987-817DA84B8CCB}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg\libs\libxml2\include">
+			<UniqueIdentifier>{607FD286--B89-8-43-FA-8-73F-12DE8528D7B0}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg\libs\libxml2\include\libxml">
+			<UniqueIdentifier>{10772C4D--A7C-6-4C-C9-B-59E-A4E498571DAE}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg\libs\svgtiny">
+			<UniqueIdentifier>{791E6660--012-7-4F-8B-8-AC1-8126DA24FA0C}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="addons\ofxSvg\libs\svgtiny\include">
+			<UniqueIdentifier>{BFCF6F6E--70B-B-44-6C-B-346-B8AE16504DDA}</UniqueIdentifier>
+		</Filter>
+	</ItemGroup>
+	<ItemGroup>
+		<ClInclude Include="src\ofApp.h">
+			<Filter>src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimp.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpAnimation.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpAnimationMixer.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpBone.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpBounds.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpMesh.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpNode.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpScene.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpSkeleton.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpTexture.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\ofxAssimpUtils.h">
+			<Filter>addons\ofxAssimp\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcAnimKeyCollection.h">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcBone.h">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcMesh.h">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcNode.h">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimp\src\Source\ofxAssimpSrcScene.h">
+			<Filter>addons\ofxAssimp\src\Source</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\aabb.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ai_assert.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\anim.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\AssertHandler.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Base64.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\BaseImporter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Bitmap.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\BlobIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ByteSwapper.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\camera.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\cexport.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\cfileio.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\cimport.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ColladaMetaData.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\color4.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\commonMetaData.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler\poppack1.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler\pstdint.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler\pushpack1.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\config.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\CreateAnimMesh.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\DefaultIOStream.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\DefaultIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\DefaultLogger.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\defs.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Exceptional.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Exporter.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\fast_atof.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\GenericProperty.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\GltfMaterial.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Hash.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Importer.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\importerdesc.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\IOStream.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\IOStreamBuffer.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\IOSystem.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\light.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\LineSplitter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\LogAux.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Logger.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\LogStream.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\material.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\MathFunctions.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\matrix3x3.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\matrix4x4.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\MemoryIOWrapper.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\mesh.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\metadata.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\NullLogger.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ObjMaterial.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ParsingUtils.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\pbrmaterial.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI\AndroidJNIIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI\BundledAssetIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\postprocess.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Profiler.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ProgressHandler.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\qnan.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\quaternion.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\RemoveComments.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\revision.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\scene.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SceneCombiner.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SGSpatialSort.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SkeletonMeshBuilder.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SmallVector.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SmoothingGroups.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SpatialSort.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StandardShapes.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StreamReader.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StreamWriter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StringComparison.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StringUtils.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Subdivision.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\texture.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\TinyFormatter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\types.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\vector2.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\vector3.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\version.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Vertex.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\XmlParser.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\XMLTools.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ZipArchiveIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpAnimation.h">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpMeshHelper.h">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpModelLoader.h">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpTexture.h">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\src\ofxAssimpUtils.h">
+			<Filter>addons\ofxAssimpModelLoader\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\aabb.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ai_assert.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\anim.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\AssertHandler.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Base64.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\BaseImporter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Bitmap.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\BlobIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ByteSwapper.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\camera.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\cexport.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\cfileio.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\cimport.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ColladaMetaData.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\color4.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\commonMetaData.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler\poppack1.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler\pstdint.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler\pushpack1.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Compiler</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\config.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\CreateAnimMesh.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\DefaultIOStream.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\DefaultIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\DefaultLogger.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\defs.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Exceptional.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Exporter.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\fast_atof.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\GenericProperty.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\GltfMaterial.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Hash.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Importer.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\importerdesc.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\IOStream.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\IOStreamBuffer.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\IOSystem.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\light.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\LineSplitter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\LogAux.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Logger.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\LogStream.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\material.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\MathFunctions.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\matrix3x3.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\matrix4x4.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\MemoryIOWrapper.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\mesh.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\metadata.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\NullLogger.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ObjMaterial.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ParsingUtils.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\pbrmaterial.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI\AndroidJNIIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI\BundledAssetIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp\port\AndroidJNI</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\postprocess.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Profiler.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ProgressHandler.hpp">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\qnan.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\quaternion.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\RemoveComments.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\revision.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\scene.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SceneCombiner.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SGSpatialSort.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SkeletonMeshBuilder.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SmallVector.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SmoothingGroups.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\SpatialSort.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StandardShapes.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StreamReader.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StreamWriter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StringComparison.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\StringUtils.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Subdivision.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\texture.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\TinyFormatter.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\types.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\vector2.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\vector3.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\version.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\Vertex.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\XmlParser.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\XMLTools.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxAssimpModelLoader\libs\assimp\include\assimp\ZipArchiveIOSystem.h">
+			<Filter>addons\ofxAssimpModelLoader\libs\assimp\include\assimp</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxBaseGui.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxButton.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxColorPicker.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxGui.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxGuiGroup.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxGuiUtils.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxInputField.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxLabel.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxPanel.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxSlider.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxSliderGroup.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxGui\src\ofxToggle.h">
+			<Filter>addons\ofxGui\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxNetwork.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxNetworkUtils.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxTCPClient.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxTCPManager.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxTCPServer.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxTCPSettings.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxUDPManager.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxNetwork\src\ofxUDPSettings.h">
+			<Filter>addons\ofxNetwork\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvBlob.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvColorImage.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvConstants.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvContourFinder.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvFloatImage.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvGrayscaleImage.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvHaarFinder.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvImage.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxCvShortImage.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\src\ofxOpenCv.h">
+			<Filter>addons\ofxOpenCv\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\aruco\aruco_calib.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\aruco</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\aruco\charuco.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\aruco</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\aruco.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\bgsegm.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired\bioinspired.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired\retina.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired\retinafasttonemapping.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired\transientareassegmentationmodule.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\bioinspired.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\calib3d\calib3d.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\calib3d</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\calib3d\calib3d_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\calib3d</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\calib3d.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\affine.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\async.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\base.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\bindings_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\bufferpool.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\check.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\core.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\core_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\block.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\border_interpolate.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\color.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\common.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\datamov_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail\color_detail.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail\reduce.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail\reduce_key_val.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail\transform_detail.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail\type_traits_detail.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail\vec_distance_detail.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\dynamic_smem.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\emulation.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\filters.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\funcattrib.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\functional.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\limits.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\reduce.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\saturate_cast.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\scan.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\simd_functions.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\transform.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\type_traits.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\utility.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\vec_distance.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\vec_math.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\vec_traits.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\warp.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\warp_reduce.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda\warp_shuffle.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda_stream_accessor.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cuda_types.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cvdef.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cvstd.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cvstd.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cvstd_wrapper.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cv_cpu_dispatch.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\cv_cpu_helper.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\detail\async_promise.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\detail\dispatch_helper.impl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\detail\exception_ptr.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\directx.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\dualquaternion.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\dualquaternion.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\eigen.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\fast_math.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\hal.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\interface.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_avx.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_avx512.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_cpp.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_forward.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_lasx.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_legacy_ops.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_lsx.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_math.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_msa.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_neon.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_rvv071.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_rvv_scalable.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_sse.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_sse_em.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_vsx.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\intrin_wasm.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\msa_macros.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal\simd_utils.impl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\mat.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\mat.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\matx.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\matx.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\neon_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\ocl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\ocl_genbase.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\ocl_defs.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\opencl_info.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\opencl_svm.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated\opencl_clblas.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated\opencl_clfft.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated\opencl_core.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated\opencl_core_wrappers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated\opencl_gl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated\opencl_gl_wrappers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\autogenerated</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_clblas.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_clfft.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_core.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_core_wrappers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_gl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_gl_wrappers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_svm_20.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_svm_definitions.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime\opencl_svm_hsa_extension.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\opencl\runtime</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\opengl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\operations.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\optim.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\ovx.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel\backend\parallel_for.openmp.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel\backend</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel\backend\parallel_for.tbb.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel\backend</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel\parallel_backend.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\parallel</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\persistence.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\quaternion.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\quaternion.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\saturate.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\simd_intrinsics.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\softfloat.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\sse_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\traits.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\types.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\types_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utility.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\allocator_stats.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\allocator_stats.impl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\filesystem.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\fp_control_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\instrumentation.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\logger.defines.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\logger.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\logtag.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\tls.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils\trace.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\va_intel.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\version.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core\vsx_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\core</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\core_detect.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\cvconfig.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\ar_hmdb.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\ar_sports.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\dataset.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\fr_adience.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\fr_lfw.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\gr_chalearn.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\gr_skig.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\hpe_humaneva.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\hpe_parse.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\ir_affine.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\ir_robot.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\is_bsds.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\is_weizmann.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\msm_epfl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\msm_middlebury.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\or_imagenet.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\or_mnist.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\or_pascal.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\or_sun.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\pd_caltech.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\pd_inria.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\slam_kitti.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\slam_tumindoor.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\sr_bsds.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\sr_div2k.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\sr_general100.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\track_alov.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\track_vot.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\tr_chars.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\tr_icdar.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\tr_svt.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\datasets\util.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\datasets</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\all_layers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\dict.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\dnn.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\dnn.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\layer.details.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\layer.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\shape_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\utils\debug_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\utils\inference_engine.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\utils</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn\version.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\dnn</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dnn_superres.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\dpm.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\bif.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\facemark.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\facemarkAAM.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\facemarkLBF.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\facemark_train.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\facerec.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\face_alignment.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\mace.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face\predict_collector.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\face</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\face.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\features2d\features2d.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\features2d</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\features2d\hal\interface.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\features2d\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\features2d.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\allocator.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\all_indices.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\any.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\autotuned_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\composite_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\config.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\defines.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\dist.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\dummy.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\dynamic_bitset.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\flann.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\flann_base.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\general.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\ground_truth.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\heap.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\hierarchical_clustering_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\index_testing.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\kdtree_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\kdtree_single_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\kmeans_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\linear_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\logger.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\lsh_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\lsh_table.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\matrix.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\miniflann.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\nn_index.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\object_factory.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\params.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\random.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\result_set.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\sampling.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\saving.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\simplex_downhill.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann\timer.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\flann</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\flann.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy\fuzzy_F0_math.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy\fuzzy_F1_math.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy\fuzzy_image.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy\types.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\fuzzy.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\hfs.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs\imgcodecs.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs\imgcodecs_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs\ios.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs\legacy\constants_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs\legacy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs\macosx.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgcodecs.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\bindings.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\detail\gcgraph.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\detail\legacy.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\hal\hal.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\hal\interface.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\hal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\imgproc.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\imgproc_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\segmentation.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc\types_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\imgproc.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash\average_hash.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash\block_mean_hash.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash\color_moment_hash.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash\img_hash_base.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash\marr_hildreth_hash.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash\phash.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash\radial_variance_hash.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\img_hash.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\intensity_transform.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\line_descriptor\descriptor.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\line_descriptor</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\line_descriptor.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\mcc\ccm.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\mcc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\mcc\checker_detector.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\mcc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\mcc\checker_model.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\mcc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\mcc.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ml\ml.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ml\ml.inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ml.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\aruco_board.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\aruco_detector.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\aruco_dictionary.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\barcode.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\charuco_detector.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\detection_based_tracker.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\face.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\graphical_code_detector.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect\objdetect.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\objdetect.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\opencv.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\opencv_modules.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\optflow\motempl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\optflow</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\optflow\pcaflow.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\optflow</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\optflow\rlofflow.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\optflow</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\optflow\sparse_matching_gpc.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\optflow</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\optflow.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\phase_unwrapping\histogramphaseunwrapping.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\phase_unwrapping</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\phase_unwrapping\phase_unwrapping.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\phase_unwrapping</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\phase_unwrapping.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\photo\cuda.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\photo</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\photo\legacy\constants_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\photo\legacy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\photo\photo.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\photo</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\photo.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\plot.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality\qualitybase.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\quality</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality\qualitybrisque.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\quality</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality\qualitygmsd.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\quality</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality\qualitymse.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\quality</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality\qualitypsnr.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\quality</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality\qualityssim.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\quality</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality\quality_utils.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\quality</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\quality.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rapid.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\map.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mapaffine.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mapper.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mappergradaffine.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mappergradeuclid.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mappergradproj.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mappergradshift.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mappergradsimilar.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mapperpyramid.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mapprojec.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\reg\mapshift.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\reg</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\colored_kinfu.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\depth.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\detail\pose_graph.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\dynafu.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\intrinsics.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\kinfu.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\large_kinfu.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\linemod.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd\volume.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\rgbd.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\saliency\saliencyBaseClasses.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\saliency</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\saliency\saliencySpecializedClasses.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\saliency</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\saliency.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\shape\emdL1.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\shape</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\shape\hist_cost.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\shape</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\shape\shape.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\shape</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\shape\shape_distance.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\shape</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\shape\shape_transformer.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\shape</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\shape.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\signal\signal_resample.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\signal</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\signal.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stereo\descriptor.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stereo</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stereo\quasi_dense_stereo.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stereo</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stereo\stereo.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stereo</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stereo.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\autocalib.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\blenders.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\camera.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\exposure_compensate.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\matchers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\motion_estimators.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\seam_finders.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\timelapsers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\util.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\util_inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\warpers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail\warpers_inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching\warpers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\stitching</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\stitching.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light\graycodepattern.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light\sinusoidalpattern.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light\structured_light.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\structured_light.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\superres\optical_flow.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\superres</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\superres.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching\icp.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching\pose_3d.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching\ppf_helpers.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching\ppf_match_3d.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching\t_hash_int.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\surface_matching.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\text\erfilter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\text</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\text\ocr.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\text</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\text\swt_text_detection.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\text</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\text\textDetector.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\text</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\text.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\feature.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\kalman_filters.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\onlineBoosting.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\tldDataset.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\tracking.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\tracking_by_matching.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\tracking_internals.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\tracking_legacy.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking\twist.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\tracking</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\tracking.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\video\background_segm.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\video</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\video\detail\tracking.detail.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\video\detail</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\video\legacy\constants_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\video\legacy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\video\tracking.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\video</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\video\video.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\video</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\video.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videoio\legacy\constants_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videoio\legacy</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videoio\registry.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videoio</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videoio\videoio.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videoio</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videoio\videoio_c.h">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videoio</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videoio.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\deblurring.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\fast_marching.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\fast_marching_inl.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\frame_source.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\global_motion.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\inpainting.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\log.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\motion_core.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\motion_stabilizing.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\optical_flow.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\outlier_rejection.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\ring_buffer.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\stabilizer.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab\wobble_suppression.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\videostab</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\videostab.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\wechat_qrcode.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\world.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xfeatures2d\cuda.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xfeatures2d</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xfeatures2d\nonfree.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xfeatures2d</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xfeatures2d.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\brightedges.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\color_match.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\deriche_filter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\disparity_filter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\edgeboxes.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\edgepreserving_filter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\edge_drawing.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\edge_filter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\estimated_covariance.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\fast_hough_transform.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\fast_line_detector.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\find_ellipses.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\fourier_descriptors.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\lsc.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\paillou_filter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\peilin.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\radon_transform.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\ridgefilter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\run_length_morphology.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\scansegment.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\seeds.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\segmentation.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\slic.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\sparse_match_interpolator.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\structured_edge_detection.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc\weighted_median_filter.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\ximgproc.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xobjdetect.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto\bm3d_image_denoising.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto\dct_image_denoising.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto\inpainting.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto\oilpainting.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto\tonemap.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto\white_balance.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxOpenCv\libs\opencv\include\opencv2\xphoto.hpp">
+			<Filter>addons\ofxOpenCv\libs\opencv\include\opencv2</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvg.h">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgCss.h">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgElements.h">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgFontBook.h">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgGroup.h">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\src\ofxSvgUtils.h">
+			<Filter>addons\ofxSvg\src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\c14n.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\catalog.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\chvalid.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\debugXML.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\dict.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\encoding.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\entities.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\globals.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\hash.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\HTMLparser.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\HTMLtree.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\list.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\nanoftp.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\nanohttp.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\parser.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\parserInternals.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\pattern.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\relaxng.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\SAX.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\SAX2.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\schemasInternals.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\schematron.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\threads.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\tree.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\uri.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\valid.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xinclude.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xlink.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlautomata.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlerror.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlexports.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlIO.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlmemory.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlmodule.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlreader.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlregexp.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlsave.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlschemas.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlschemastypes.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlstring.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlunicode.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlversion.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xmlwriter.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xpath.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xpathInternals.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\libxml2\include\libxml\xpointer.h">
+			<Filter>addons\ofxSvg\libs\libxml2\include\libxml</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\svgtiny\include\svgtiny.h">
+			<Filter>addons\ofxSvg\libs\svgtiny\include</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\svgtiny\include\xmlerror.h">
+			<Filter>addons\ofxSvg\libs\svgtiny\include</Filter>
+		</ClInclude>
+		<ClInclude Include="..\..\openFrameworks\addons\ofxSvg\libs\svgtiny\include\xmlparser.h">
+			<Filter>addons\ofxSvg\libs\svgtiny\include</Filter>
+		</ClInclude>
+	</ItemGroup>
+	<ItemGroup>
+		<ResourceCompile Include="icon.rc" />
+	</ItemGroup>
+</Project>

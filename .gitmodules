@@ -8,3 +8,6 @@
 [submodule "YoutubeTool"]
 	path = YoutubeTool
 	url = https://github.com/ZhangChen429/YoutubeTool.git
+[submodule "openFrameworks"]
+	path = openFrameworks
+	url = https://github.com/openframeworks/openFrameworks.git

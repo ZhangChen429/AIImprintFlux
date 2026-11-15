@@ -1,0 +1,7 @@
+ofxAssimp
+ofxGui
+ofxNetwork
+ofxOpenCv
+ofxSvg
+ofxThreadedImageLoader
+ofxXmlSettings

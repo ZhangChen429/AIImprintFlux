@@ -1,0 +1,1 @@
+{"name":"Noise","params":{"harmonics":20,"texScale":100.0,"threshold":0.699999988079071,"timeScale":1.5,"transition":0.10000000149011612,"uvOffsetX":0.0,"uvOffsetY":0.0},"state":"SHEPARD_NOISE","textureSourceIndex":0}

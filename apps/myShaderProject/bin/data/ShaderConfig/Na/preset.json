@@ -1,0 +1,1 @@
+{"name":"Na","params":{"harmonics":20,"texScale":810.0,"threshold":0.699999988079071,"timeScale":1.5,"transition":0.0,"uvOffsetX":0.019499991089105606,"uvOffsetY":-0.013000010512769222},"shaderName":"shepardNoise","state":"SHEPARD_NOISE","textureFile":"texture.png"}

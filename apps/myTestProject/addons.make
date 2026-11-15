@@ -1,0 +1,6 @@
+ofxAssimp
+ofxAssimpModelLoader
+ofxGui
+ofxNetwork
+ofxOpenCv
+ofxSvg
