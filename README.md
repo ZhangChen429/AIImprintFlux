@@ -8,8 +8,14 @@ AI/
 │   └── upstream/         Pi 官方源码 Git 子模块，跟踪 stable 分支
 ├── Ollama/               模型部署相关配置与记录
 ├── AIProject/            AI 实验与项目
+├── RustBackend/          Rust 后端入门项目，独立私有仓库子模块
+├── GoDeviceBackend/      Go 设备管理后端学习项目，独立私有仓库子模块
 └── Node笔记/             Node.js 学习笔记
 ```
+
+Rust 后端学习从 [RustBackend/README.md](RustBackend/README.md) 开始：包含启动说明、待办事项 API 和中文练习路线。该子模块为私有仓库，克隆时需要有访问权限的 GitHub 账号。
+
+Go 设备管理后端从 [GoDeviceBackend/README.md](GoDeviceBackend/README.md) 开始：包含设备注册、心跳、在线状态和后续 ESP32 局域网接入说明。该子模块也是私有仓库。
 
 ## 获取仓库
 

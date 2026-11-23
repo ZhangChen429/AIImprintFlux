@@ -11,3 +11,15 @@
 [submodule "openFrameworks"]
 	path = openFrameworks
 	url = https://github.com/openframeworks/openFrameworks.git
+[submodule "openai-agents-python"]
+	path = openai-agents-python
+	url = https://github.com/openai/openai-agents-python.git
+[submodule "langgraph"]
+	path = langgraph
+	url = https://github.com/langchain-ai/langgraph.git
+[submodule "RustBackend"]
+	path = RustBackend
+	url = https://github.com/ZhangChen429/RustBackend.git
+[submodule "GoDeviceBackend"]
+	path = GoDeviceBackend
+	url = https://github.com/ZhangChen429/GoDeviceBackend.git
