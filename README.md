@@ -11,7 +11,8 @@ AI/
 ├── RustBackend/          Rust 后端入门项目，独立私有仓库子模块
 ├── GoDeviceBackend/      Go 设备管理后端学习项目，独立私有仓库子模块
 ├── EdgeComputingCar/     边缘计算小车，独立私有仓库子模块
-│   ├── ESP32MotionControl/ ESP32 移动控制
+│   ├── ESP32MotionControl/ ESP32 运动控制项目分类
+│   │   └── esp32-gamepad-car/ 手柄麦克纳姆小车
 │   └── DepthCameraSLAM/   深度相机 SLAM
 └── Node笔记/             Node.js 学习笔记
 ```
@@ -20,7 +21,7 @@ Rust 后端学习从 [RustBackend/README.md](RustBackend/README.md) 开始：包
 
 Go 设备管理后端从 [GoDeviceBackend/README.md](GoDeviceBackend/README.md) 开始：包含设备注册、心跳、在线状态和后续 ESP32 局域网接入说明。该子模块也是私有仓库。
 
-边缘计算小车从 [EdgeComputingCar/README.md](EdgeComputingCar/README.md) 开始，包含 ESP32 移动控制和深度相机 SLAM 两个模块，面向 RK3588 小车集成。该子模块为私有仓库。
+边缘计算小车从 [EdgeComputingCar/README.md](EdgeComputingCar/README.md) 开始，包含 ESP32 运动控制和深度相机 SLAM 两个模块；ESP32 模块下按小车、机械臂等设备项目分级组织，面向 RK3588 小车集成。该子模块为私有仓库。
 
 ## 获取仓库
 
