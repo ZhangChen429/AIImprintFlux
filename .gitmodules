@@ -26,3 +26,6 @@
 [submodule "SpdrBot"]
 	path = SpdrBot
 	url = https://github.com/Indystrycc/SpdrBot.git
+[submodule "EdgeComputingCar"]
+	path = EdgeComputingCar
+	url = https://github.com/ZhangChen429/EdgeComputingCar.git
