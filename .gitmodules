@@ -23,3 +23,6 @@
 [submodule "GoDeviceBackend"]
 	path = GoDeviceBackend
 	url = https://github.com/ZhangChen429/GoDeviceBackend.git
+[submodule "SpdrBot"]
+	path = SpdrBot
+	url = https://github.com/Indystrycc/SpdrBot.git
