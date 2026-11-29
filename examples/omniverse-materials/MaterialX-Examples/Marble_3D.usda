@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "MaterialX_Marble_3D"
+)
+
+over "MaterialX_Marble_3D" (
+    prepend references = @./standard_surface_marble_solid.mtlx@</MaterialX/Materials/Marble_3D>
+)
+{
+}
+
