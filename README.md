@@ -64,4 +64,4 @@ Pi 登录凭据、会话、安装依赖、模型权重和缓存均留在本地�
 
 ## ESP32 固件与边缘计算项目
 
-ESP32 小车源码位于 `EdgeComputingCar/ESP32MotionControl/esp32-gamepad-car/`，由 EdgeComputingCar 直接管理。`ROS_ESP` 仍引用 RosItem 的其他项目，不再包含这份固件。
+ESP32 小车源码位于 `EdgeComputingCar/ESP32MotionControl/esp32-gamepad-car/`，由 EdgeComputingCar 直接管理。`ROS_Item` 仍引用 RosItem 的其他项目，不再包含这份固件。
