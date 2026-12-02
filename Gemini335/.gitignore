@@ -1,0 +1,25 @@
+# Installed separately; never vendor the SDK or installers.
+/sdk/
+*.deb
+/build/
+/output/
+# Legacy executables generated before build.sh existed.
+/capture_pointcloud
+/inspect_streams
+/live_preview
+/official_point_cloud
+*.o
+*.so*
+__pycache__/
+*.py[cod]
+# Local camera captures and logs (keep source and documentation).
+/Log/
+*.log
+*.ply
+*.raw
+/capture_info.txt
+/pointcloud_*.png
+/official_capture/
+/session-*/
+# Unrelated local project with its own Git history.
+/esp32-cat-display/
