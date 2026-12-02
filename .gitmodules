@@ -29,3 +29,6 @@
 [submodule "EdgeComputingCar"]
 	path = EdgeComputingCar
 	url = https://github.com/ZhangChen429/EdgeComputingCar.git
+[submodule "ROS_ESP"]
+	path = ROS_ESP
+	url = https://github.com/ZhangChen429/RosItem.git
