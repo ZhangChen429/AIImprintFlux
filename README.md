@@ -64,10 +64,4 @@ Pi 登录凭据、会话、安装依赖、模型权重和缓存均留在本地�
 
 ## ESP32 固件与边缘计算项目
 
-`ROS_ESP`（[RosItem](https://github.com/ZhangChen429/RosItem)）和 `EdgeComputingCar` 是两个并列的子模块。ESP32 固件位于 `ROS_ESP/esp32-gamepad-car/`，不嵌套在 EdgeComputingCar 中。
-
-```bash
-git submodule update --init ROS_ESP EdgeComputingCar
-```
-
-两者独立提交、推送，再分别更新本仓库中的子模块指针。此工作区的 ROS_ESP 不会自动同步其他本机工作区的未提交修改。
+ESP32 小车源码位于 `EdgeComputingCar/ESP32MotionControl/esp32-gamepad-car/`，由 EdgeComputingCar 直接管理。`ROS_ESP` 仍引用 RosItem 的其他项目，不再包含这份固件。
