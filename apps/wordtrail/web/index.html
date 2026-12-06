@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f3eb">
+<title>Wordtrail · 英语故事练习</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="top-inner">
+<a class="brand" href="/" aria-label="Wordtrail 首页"><span aria-hidden="true">✦</span> Wordtrail</a>
+<nav aria-label="主导航"><button type="button" id="studio-tab" aria-pressed="true">故事练习</button><button type="button" id="library-tab" aria-pressed="false">我的故事</button></nav>
+<div class="account"><span id="account-name"></span><button class="outline" type="button" id="account-button">登录</button></div>
+</div></header>
+<main>
+<section id="studio">
+<div class="intro"><p class="eyebrow">VOCABULARY STUDIO</p><h1>把单词写进<span>故事里</span></h1><p>输入想学的英文单词，读一篇短文，再看图试着复述。</p></div>
+<div class="grid">
+<aside class="builder card">
+<h2>创作短文</h2>
+<form id="generate-form">
+<label for="words">目标单词</label>
+<textarea id="words" name="words" maxlength="420" placeholder="harbor, wander, reminder, calm" required></textarea>
+<div class="field-hint"><span>用逗号、空格或换行分隔</span><span id="word-count">0 / 12</span></div>
+<button class="link" id="example" type="button">填入示例单词 ↗</button>
+<label for="level">阅读难度</label>
+<select id="level" name="level"><option value="A2">A2 · 初级</option><option value="B1">B1 · 中级</option><option value="B2">B2 · 中高级</option></select>
+<button type="submit" class="primary" id="generate-button">✦ 生成我的故事</button>
+<p class="hint" id="model-status"></p>
+<p class="error" id="generation-error" role="alert"></p>
+</form>
+</aside>
+<article class="story card" aria-labelledby="story-title">
+<div class="cover" id="cover"></div>
+<div class="story-body">
+<div class="story-meta"><span id="story-level"></span><span id="review-count"></span></div>
+<h2 id="story-title" lang="en"></h2>
+<div class="story-controls">
+<button type="button" class="outline" id="translation" aria-pressed="false">查看译文</button>
+<button type="button" class="outline" id="recall" aria-pressed="false">开始背诵</button>
+</div>
+<p class="recall-note" id="recall-note" hidden>看图和目标单词，试着用英语复述故事。准备好后可以核对原文。</p>
+<div id="passage" lang="en"></div><div id="translated" hidden></div>
+<div class="vocab"><h3>目标单词</h3><ul id="vocabulary"></ul></div>
+<button type="button" class="primary review-button" id="review" hidden>完成本次复习</button>
+<p class="feedback" role="status" id="review-status"></p>
+</div>
+</article>
+</div>
+</section>
+<section id="library" hidden><div class="intro"><p class="eyebrow">YOUR LIBRARY</p><h1>我的故事</h1><p>打开一篇读过的故事，继续背诵。</p></div><div id="library-items"></div></section>
+<p id="app-error" class="error" role="alert"></p>
+</main>
+<dialog id="auth-dialog">
+<form id="auth-form">
+<button class="close outline" id="close-auth" type="button" aria-label="关闭">×</button>
+<h2 id="auth-title">登录 Wordtrail</h2>
+<p>保存故事和每次复习的进度。</p>
+<label for="user">用户名</label><input id="user" name="user" autocomplete="username" required minlength="3" maxlength="24" pattern="[A-Za-z0-9_]+">
+<label for="password">密码</label><input id="password" name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="72">
+<p id="auth-error" class="error" role="alert"></p>
+<button class="primary" id="auth-submit" type="submit">登录</button>
+<button class="link" id="switch-auth" type="button">还没有账号？注册</button>
+</form>
+</dialog>
+</body>
+</html>
