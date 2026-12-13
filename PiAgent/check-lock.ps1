@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Continue'
-$dir = 'F:\Oll\AIImprintFlux\PiAgent\node_modules\@earendil-works\pi-tui\native\win32'
+$dir = Join-Path $PSScriptRoot 'node_modules\@earendil-works\pi-tui\native\win32'
 Get-ChildItem -LiteralPath $dir -Recurse -Filter '*.node' | ForEach-Object {
     $file = $_.FullName
     try {

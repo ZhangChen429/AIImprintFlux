@@ -7,10 +7,10 @@ Pi 1.4.0 原始依赖固定了存在已知漏洞的 undici 8.10.2，本工作区
 
 ## 启动
 
-在 PowerShell 中运行：
+从仓库根目录打开 PowerShell，运行以下命令。如果已经在 PiAgent 目录中，直接执行第二行即可。
 
 ```powershell
-cd E:\SoftApp\AI\PiAgent
+Set-Location .\PiAgent
 .\pi.cmd
 ```
 
