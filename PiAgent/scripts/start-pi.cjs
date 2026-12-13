@@ -6,6 +6,16 @@ const workspace = path.resolve(__dirname, '..');
 process.chdir(workspace);
 process.env.PI_CODING_AGENT_DIR = path.join(workspace, '.pi-agent');
 
+const { parseEnv } = require('node:util');
+function loadProviderKey(filename, variable) {
+  const file = path.join(process.env.PI_CODING_AGENT_DIR, filename);
+  if (process.env[variable] || !fs.existsSync(file)) return;
+  const value = parseEnv(fs.readFileSync(file, 'utf8'))[variable]?.trim();
+  if (value) process.env[variable] = value;
+}
+loadProviderKey('.env.deepseek', 'DEEPSEEK_API_KEY');
+loadProviderKey('.env.ark', 'ARK_API_KEY');
+
 const cli = path.join(workspace, 'node_modules', '@earendil-works', 'pi-coding-agent', 'dist', 'cli.js');
 try {
   const upstreamPackage = JSON.parse(fs.readFileSync(path.join(workspace, 'upstream', 'packages', 'coding-agent', 'package.json'), 'utf8'));

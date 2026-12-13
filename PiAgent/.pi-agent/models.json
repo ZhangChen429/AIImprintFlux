@@ -1,0 +1,175 @@
+{
+  "providers": {
+    "openai": {
+      "models": [
+        {
+          "id": "gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
+          "api": "openai-responses",
+          "baseUrl": "https://api.openai.com/v1",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "contextWindow": 272000,
+          "maxTokens": 128000,
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "max"
+          },
+          "cost": {
+            "input": 8,
+            "output": 40,
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "tiers": [
+              {
+                "inputTokensAbove": 272000,
+                "input": 16,
+                "output": 60,
+                "cacheRead": 0.8,
+                "cacheWrite": 20
+              }
+            ]
+          },
+          "compat": {
+            "supportsStrictMode": true,
+            "supportsOpenAIGrammarTools": true,
+            "supportsAdditionalTools": true,
+            "supportsToolSearch": true,
+            "supportsMidConvoSystemMessages": true,
+            "supportsExplicitPromptCacheMode": true,
+            "supportsMidConvoEffort": true
+          },
+          "inputLimits": {
+            "maxRequestBytes": 536870912,
+            "images": {
+              "maxPerRequest": 1500,
+              "resize": {
+                "maxWidth": 2000,
+                "maxHeight": 2000,
+                "maxBytes": 4718592,
+                "jpegQuality": 80
+              }
+            }
+          }
+        }
+      ],
+      "modelOverrides": {
+        "gpt-6.2-sol": {
+          "contextWindow": 500000
+        },
+        "gpt-6.1-terra": {
+          "contextWindow": 500000
+        },
+        "gpt-6.1-sol": {
+          "contextWindow": 500000
+        }
+      }
+    },
+    "agent-plan": {
+      "api": "openai-completions",
+      "apiKey": "$ARK_API_KEY",
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+      "models": [
+        {
+          "id": "ark-code-latest"
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "doubao-seed-evolving",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 256000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "doubao-seed-2.1-pro",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 256000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "doubao-seed-2.1-lite",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 256000
+        },
+        {
+          "contextWindow": 256000,
+          "id": "doubao-seed-2.0-mini",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "glm-5.3",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 128000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "glm-5.4",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "glm-5.3-flash",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "kimi-k3.1-pro",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 1024000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "kimi-k2.8-preview",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000
+        },
+        {
+          "contextWindow": 1024000,
+          "id": "glm-latest",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 128000
+        }
+      ]
+    }
+  }
+}

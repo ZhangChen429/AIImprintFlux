@@ -1,0 +1,14 @@
+{
+  "voice_id": "Wise_Woman",
+  "pitch": 0,
+  "speed": 1,
+  "volume": 1,
+  "bitrate": 128000,
+  "channel": "mono",
+  "emotion": "disgusted",
+  "sample_rate": 32000,
+  "audio_format": "mp3",
+  "language_boost": "None",
+  "subtitle_enable": false,
+  "english_normalization": false
+}
