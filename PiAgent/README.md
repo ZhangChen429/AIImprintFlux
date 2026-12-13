@@ -1,5 +1,71 @@
 # Pi Agent
 
+## 新用户入门：配置 API 密钥
+
+按需配置即可。用豆包等方舟模型时配置火山方舟，用 DeepSeek 官方模型时配置 DeepSeek，使用 MiniMax 语音合成时配置 Replicate。三项服务独立计费，密钥不能混用。
+
+### 1. 到哪里申请密钥
+
+| 服务 | 官方入口与操作 | 本地文件 |
+|---|---|---|
+| 火山方舟 Agent Plan | 登录 [Agent Plan 控制台](https://ark.volcengine.com/region:cn-beijing/subscription/agent-plan)，确认已订阅套餐，复制 **Agent Plan 专属 API Key**。普通方舟 API Key 不适用，详见[官方接入说明](https://docs.volcengine.com/docs/ark/agent-plan-personal-other-tools?lang=zh)。 | `.env.ark` |
+| DeepSeek 官方直连 | 登录 [DeepSeek API Keys](https://platform.deepseek.com/api_keys)，创建并复制 API Key。可参考[首次调用指南](https://api-docs.deepseek.com/zh-cn/)。 | `.env.deepseek` |
+| Replicate 上的 MiniMax 语音 | 登录 [Replicate API Tokens](https://replicate.com/account/api-tokens)，创建并复制一个 Token。这里用的是 Replicate 令牌，详见[令牌管理说明](https://replicate.com/docs/topics/security/api-tokens)。 | `.env.replicate` |
+
+### 2. 创建纯文本文件
+
+首次安装请先在 `PiAgent` 目录运行 `.\setup.cmd`。打开与 `pi.cmd` 同级的 `.pi-agent` 文件夹，在里面新建需要的文件。已有文件直接编辑，保留其他内容。
+
+```text
+PiAgent/
+├── pi.cmd
+└── .pi-agent/
+    ├── .env.ark
+    ├── .env.deepseek
+    └── .env.replicate
+```
+
+每个文件只需写入对应的一行。将等号右侧的示例文字替换为自己的完整密钥，保留左侧变量名。使用 UTF-8 保存。Windows 记事本另存时选择“所有文件”，确认文件名以点开头，末尾没有多余的 `.txt`。
+
+**`.pi-agent/.env.ark`**
+
+```dotenv
+ARK_API_KEY=替换为方舟AgentPlan专属密钥
+```
+
+**`.pi-agent/.env.deepseek`**
+
+```dotenv
+DEEPSEEK_API_KEY=替换为DeepSeek官方密钥
+```
+
+**`.pi-agent/.env.replicate`**
+
+```dotenv
+REPLICATE_API_TOKEN=替换为Replicate令牌
+```
+
+这三个文件已被 Git 忽略。请勿把真实密钥写入源码、`models.json`、README 或聊天消息。如果密钥泄露，请到对应平台撤销并重新创建。
+
+### 3. 启动并检查
+
+在 `PiAgent` 目录运行以下 PowerShell 命令。第一行只显示文件名，方便检查是否误加了 `.txt`。
+
+```powershell
+Get-ChildItem -Force .\.pi-agent -Filter '.env.*' -Name
+.\pi.cmd
+```
+
+| 服务 | 在 Pi 中验证 |
+|---|---|
+| 火山方舟 | 输入 `/model`，搜索并选择 `ark-code-latest [agent-plan]`，发送一句简短消息。 |
+| DeepSeek | 输入 `/model`，搜索并选择 `deepseek-flash [deepseek]`，发送一句简短消息。 |
+| Replicate | 输入 `/tts [御姐音] 你好`。看到音频保存路径后点击“播放”。`/voices` 只查本地音色库，无法验证令牌。 |
+
+实际发送消息或生成语音可能消耗额度。仅看到模型名称，无法确认密钥有效。修改文件后请退出 Pi，再通过 `.\pi.cmd` 启动。如果仍使用旧密钥，请检查同名环境变量，它们优先于文件中的值。认证失败时先核对文件名、变量名和密钥所属平台，再检查账户额度或套餐状态。
+
+## 项目结构
+
 `upstream/` 是 Pi 官方源码的 Git 子模块，跟踪 `stable` 分支，由主仓库固定具体提交。
 实际启动使用与子模块版本一致的官方 npm 发布包，安装在本目录的 `node_modules` 中；启动器会核对两者版本。
 这样可以阅读和更新源码，同时省去完整 monorepo 的本机编译。
@@ -16,7 +82,7 @@ Set-Location .\PiAgent
 
 也可以运行 `npm.cmd run pi`。这些入口把工作目录固定到本目录，将 Pi 的配置、登录凭据和会话保存在 `.pi-agent` 中。
 
-首次启动后，输入 `/login` 连接模型服务商，再用 `/model` 选择模型。安装 Pi 本身不会提供模型或 API 额度。
+上面三项服务无需再通过 `/login` 填写密钥。其他需要登录的服务商可以通过 `/login` 连接，再用 `/model` 选择模型。安装 Pi 本身不会提供模型或 API 额度。
 
 检查安装：
 
