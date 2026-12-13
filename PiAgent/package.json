@@ -6,11 +6,17 @@
   "scripts": {
     "pi": "node scripts/start-pi.cjs",
     "setup": "node scripts/manage-pi.cjs setup",
-    "update:pi": "node scripts/manage-pi.cjs update"
+    "update:pi": "node scripts/manage-pi.cjs update",
+    "video:ecs": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/Video/render.mjs"
   },
   "dependencies": {
     "@earendil-works/pi-coding-agent": "1.4.0",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/renderer": "4.0.549",
     "node-web-audio-api": "2.3.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549",
     "replicate": "1.4.0",
     "typebox": "1.3.27"
   },

@@ -133,3 +133,17 @@ setup/update 会保留已有 `.pi-agent` 配置和凭据；首次安装使用 `c
 `.pi-agent`、`.npm-cache`、`node_modules` 和环境变量文件已加入 `.gitignore`。不要分享 `.pi-agent/auth.json`，其中可能保存登录凭据。
 
 官方资料：[Pi](https://pi.dev/) · [Pi 模型配置](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/models.md) · [Ollama](https://docs.ollama.com/) · [Ollama Cloud](https://docs.ollama.com/cloud)
+
+## Seed Audio 1.5 双人短播客
+
+在[火山方舟控制台](https://ark.volcengine.com/region:cn-beijing/apiKey)获取有权使用 Seed Audio 1.5 的方舟通用 API Key，在本机创建 `.pi-agent/.env.seedaudio`，填入一行
+
+```dotenv
+SEED_AUDIO_API_KEY=你的方舟通用密钥
+```
+
+保留原来的 `.env.ark` 和 `.env.doubao`。程序优先读取同名环境变量和上述独立文件，未配置时尝试 ARK_API_KEY。Agent Plan 专属密钥可能返回 401。语音播客的 DOUBAO_SPEECH_API_KEY 不用于此接口。
+
+在 Pi 中执行 `/reload` 后使用 `/seed-audio`，默认读取 [ECS 短稿](scripts/SeedAudio/ecs.txt)，目标约 20 秒，实际时长由模型决定。也可以输入 `/seed-audio 你的提示词`。首次生成需要确认，可能产生费用。相同提示词和模型参数复用本地 MP3，文件位于 `output/speech/seed-audio/`，不会自动播放。
+
+命令行运行 `node scripts/SeedAudio/generate.mjs --synthesize` 会直接授权一次缺失缓存的生成。去掉 `--synthesize` 只查缓存。[方舟音频生成 API](https://docs.volcengine.com/docs/ark/generate-audio-api?lang=zh)

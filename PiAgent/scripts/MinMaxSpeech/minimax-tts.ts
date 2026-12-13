@@ -1,3 +1,4 @@
+import { choices, configureSpeech } from "./tts-config.ts";
 import {catalog, resolveVoice, search} from "./minimax-voices.ts";
 import Replicate from "replicate";
 import { Type, type Static } from "typebox";
@@ -78,6 +79,14 @@ const emotionLabel = ([id,cn]:string[]) => cn+" ("+id+")";
 const findEmotion = (value:string) => emotions.find(row=>row.includes(value.trim().toLowerCase()));
 const settingsPath = join(agent,"minimax-tts.json");
 
+async function chooseEmotion(ctx:ExtensionContext, title:string) {
+  const current=(await readSettings(settingsPath,true)).emotion ?? "auto";
+  const rows=[...emotions].sort((a,b)=>Number(b[0]===current)-Number(a[0]===current));
+  const labels=rows.map(row=>(row[0]===current ? "✓ " : "  ")+emotionLabel(row));
+  const picked=await ctx.ui.select(title,labels);
+  return picked ? rows[labels.indexOf(picked)] : undefined;
+}
+
 function parseSpeech(args:string) {
   const params:{text:string,voice_name?:string,emotion?:string} = {text:args.trimStart()};
   for (let i=0;i<2;i++) {
@@ -102,12 +111,12 @@ const settings = Type.Object({
   pitch: Type.Integer({minimum:-12, maximum:12}),
   speed: Type.Number({minimum:0.5, maximum:2}),
   volume: Type.Number({minimum:0, maximum:10}),
-  bitrate: choice([32000,64000,128000,256000]),
-  channel: choice(["mono","stereo"]),
+  bitrate: choice(choices.bitrate),
+  channel: choice(choices.channel),
   emotion: choice(emotions.map(row=>row[0])),
-  sample_rate: choice([8000,16000,22050,24000,32000,44100]),
-  audio_format: choice(["mp3","wav","flac","pcm"]),
-  language_boost: choice(("None Automatic Chinese Chinese,Yue Cantonese English Arabic Russian Spanish French Portuguese German Turkish Dutch Ukrainian Vietnamese Indonesian Japanese Italian Korean Thai Polish Romanian Greek Czech Finnish Hindi Bulgarian Danish Hebrew Malay Persian Slovak Swedish Croatian Filipino Hungarian Norwegian Slovenian Catalan Nynorsk Tamil Afrikaans").split(" ")),
+  sample_rate: choice(choices.sample_rate),
+  audio_format: choice(choices.audio_format),
+  language_boost: choice(choices.language_boost),
   subtitle_enable: Type.Boolean({description:"请求句子时间戳，平台可能只返回音频"}),
   english_normalization: Type.Boolean()
 }, {additionalProperties:false});
@@ -128,7 +137,15 @@ async function readSettings(path: string, optional = false) {
   }
 }
 
-async function speak({text, voice_name, ...overrides}: Static<typeof parameters>, cancel?: AbortSignal) {
+async function saveSettings(config:object) {
+  const temp=settingsPath+"."+randomUUID()+".tmp";
+  try {
+    await writeFile(temp,JSON.stringify(config,null,2)+"\n",{flag:"wx"});
+    await rename(temp,settingsPath);
+  } finally { await unlink(temp).catch(()=>{}); }
+}
+
+export async function speak({text, voice_name, ...overrides}: Static<typeof parameters>, cancel?: AbortSignal) {
   if (!text.trim()) throw new Error("用法：/tts 你好，世界！");
   if ([...text].length > 10000) throw new Error("单次最多朗读 10000 个字符。");
   const defaults = await readSettings(join(root,"config","minimax-tts.example.json"));
@@ -242,35 +259,61 @@ export default function (pi: ExtensionAPI) {
       return {content:[{type:"text",text:search(await catalog(agent),query)}],details:{}};
     }
   });
+  pi.registerCommand("ttsconfig", {
+    description:"配置 MiniMax 语音参数，保存后可选择是否生成语音",
+    async handler(_args,ctx) {
+      if (!ctx.hasUI) return ctx.ui.notify("请在交互模式中打开语音配置","error");
+      try {
+        const defaults=await readSettings(join(root,"config","minimax-tts.example.json"));
+        const draft={...defaults,...await readSettings(settingsPath,true)};
+        const text=await configureSpeech(ctx,agent,emotions,draft,async data=>{
+          const [error]=Value.Errors(settings,data);
+          if (error) throw new Error("语音参数错误 "+error.instancePath+" "+error.message);
+          if (/[\p{Script=Han}]/u.test(String(data.voice_id)))
+            resolveVoice(await catalog(agent),String(data.voice_id));
+          await saveSettings(data);
+        });
+        if (!text) return;
+        const {file,message}=await speak({text,...draft});
+        display(ctx,file,message);
+      } catch(e) { ctx.ui.notify(e instanceof Error ? e.message : "语音配置失败","error"); }
+    }
+  });
   pi.registerCommand("emotion", {
     description:"选择并保存默认语音情绪，也可输入 /emotion 开心 或 /emotion auto",
     async handler(args,ctx) {
       try {
         let selected=findEmotion(args);
         if (!args.trim()) {
-          const current=(await readSettings(settingsPath,true)).emotion ?? "auto";
-          const labels=emotions.map(row=>(row[0]===current ? "✓ " : "  ")+emotionLabel(row));
-          const picked=await ctx.ui.select("默认语音情绪  ·  Enter 保存  ·  Esc 取消",labels);
-          if (!picked) return;
-          selected=emotions[labels.indexOf(picked)];
+          selected=await chooseEmotion(ctx,"默认语音情绪  ·  Enter 保存  ·  Esc 取消");
+          if (!selected) return;
         }
         if (!selected) throw new Error("可选情绪："+emotions.map(emotionLabel).join("、"));
         const config=await readSettings(settingsPath,true);
         config.emotion=selected[0];
-        const temp=settingsPath+"."+randomUUID()+".tmp";
-        try {
-          await writeFile(temp,JSON.stringify(config,null,2)+"\n",{flag:"wx"});
-          await rename(temp,settingsPath);
-        } finally { await unlink(temp).catch(()=>{}); }
+        await saveSettings(config);
         ctx.ui.notify("默认语音情绪已设为 "+emotionLabel(selected),"info");
       } catch (e) { ctx.ui.notify(e instanceof Error ? e.message : "保存情绪失败","error"); }
     }
   });
   pi.registerCommand("tts", {
-    description: "MiniMax 云端语音合成（按量计费） /tts [御姐音] [开心] 要朗读的文字，音色和情绪均可省略",
+    description: "选择本次情绪并输入文本（按量计费），也可直接 /tts [御姐音] [开心] 你好",
     async handler(args, ctx) {
       try {
-        const {file,message} = await speak(parseSpeech(args));
+        const params=parseSpeech(args);
+        if (ctx.hasUI && !params.emotion) {
+          const action=params.text.trim() ? "Enter 付费合成" : "Enter 下一步";
+          const selected=await chooseEmotion(ctx,"本次语音情绪  ·  "+action+"  ·  Esc 取消");
+          if (!selected) return;
+          params.emotion=selected[0];
+        }
+        if (ctx.hasUI && !params.text.trim()) {
+          const label=findEmotion(params.emotion ?? "")?.[1];
+          const text=await ctx.ui.input("朗读文本（"+label+"）  ·  Enter 付费合成  ·  Esc 取消");
+          if (!text?.trim()) return;
+          params.text=text;
+        }
+        const {file,message} = await speak(params);
         display(ctx,file,message);
       }
       catch (e) { ctx.ui.notify(e instanceof Error ? e.message : "语音生成失败", "error"); }

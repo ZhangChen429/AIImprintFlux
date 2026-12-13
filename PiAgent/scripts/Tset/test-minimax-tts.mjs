@@ -47,8 +47,8 @@ globalThis.fetch=async (url,opts)=>{
   return new Response(input.audio_format==="mp3"?"ID3test":"RIFFtest");
 };
 const {default:install}=await import("../MinMaxSpeech/minimax-tts.ts");
-let renderer,emotion;
-install({on:()=>{},registerEntryRenderer:(name,fn)=>renderer=fn,appendEntry:(name,data)=>{msg=data.message;widget=renderer({data});},registerTool:t=>tool=t,registerCommand:(n,c)=>{if(n==="emotion")emotion=c;if(n==="stoptts")stop=c;if(n==="play")play=c;if(n==="tts")cmd=c}});
+let renderer,emotion,configure;
+install({on:()=>{},registerEntryRenderer:(name,fn)=>renderer=fn,appendEntry:(name,data)=>{msg=data.message;widget=renderer({data});},registerTool:t=>tool=t,registerCommand:(n,c)=>{if(n==="ttsconfig")configure=c;if(n==="emotion")emotion=c;if(n==="stoptts")stop=c;if(n==="play")play=c;if(n==="tts")cmd=c}});
 const first=await tool.execute("",{text:"中文"},undefined,undefined,{hasUI:true,ui:{notify(){}}});
 assert.equal(opened,undefined);
 assert.deepEqual(input,{...defaults,text:"中文"});
@@ -63,7 +63,7 @@ assert.match(second.content[0].text,/未返回独立字幕/);
 assert.match(second.details.file,/\.wav$/);
 await unlink(second.details.file);
 let msg,widget;
-await cmd.handler("测试",{hasUI:true,ui:{notify:m=>msg=m}});
+await cmd.handler("测试",{hasUI:true,ui:{notify:m=>msg=m,select:async(_,items)=>items[0]}});
 assert.equal(input.emotion,"happy");assert.equal(input.text,"测试");
 const saved=msg.split(" ").at(-1);
 checkLinks(widget,saved);
@@ -145,7 +145,67 @@ for(const [args,expected] of [["[御姐音] [平静] 测试","calm"],["[开心] 
 await emotion.handler("自动",{ui});
 assert.equal(JSON.parse(await readFile(local,"utf8")).emotion,"auto");
 assert.equal(requests,9);
+const steps=[];
+const interactive={hasUI:true,ui:{notify:m=>msg=m,
+  select:async(_,items)=>{steps.push("select");return items.find(i=>i.includes("calm"));},
+  input:async()=>{steps.push("input");return "菜单测试";}
+}};
+await cmd.handler("",interactive);
+assert.deepEqual(steps,["select","input"]);
+assert.equal(input.emotion,"calm");
+assert.equal(input.text,"菜单测试");
+await unlink(msg.split(" ").at(-1));
+await cmd.handler("[御姐音] 你好",interactive);
+assert.equal(input.voice_id,"female-yujie");
+assert.equal(input.emotion,"calm");
+assert.equal(input.text,"你好");
+await unlink(msg.split(" ").at(-1));
+await cmd.handler("[开心] 你好",interactive);
+assert.deepEqual(steps,["select","input","select"]);
+assert.equal(input.emotion,"happy");
+await unlink(msg.split(" ").at(-1));
+await cmd.handler("取消",{hasUI:true,ui:{...interactive.ui,select:async()=>undefined}});
+await cmd.handler("",{hasUI:true,ui:{...interactive.ui,input:async()=>undefined}});
+assert.equal(requests,12);
+assert.equal(JSON.parse(await readFile(local,"utf8")).emotion,"auto");
+console.log("PASS /tts emotion first, text prompt, overrides, cancel without requests");
 console.log("PASS emotion menu, cancel, persistence, one-off overrides");
+async function menu(steps,approve=false) {
+  const notices=[];
+  await configure.handler("",{hasUI:true,ui:{
+    notify:m=>notices.push(m),
+    select:async(title,items)=>{
+      const step=steps.shift();
+      if(step===null) return;
+      const option=items.find(i=>i.trim().startsWith(step));
+      if(!option) throw Error(title+" 找不到 "+step);
+      return option;
+    },
+    input:async()=> "0.87", editor:async()=> "测试语音",
+    confirm:async()=>approve
+  }});
+  assert.deepEqual(notices,[]);
+  assert.deepEqual(steps,[]);
+}
+const before=await readFile(local,"utf8");
+await menu(["情绪","悲伤",null]);
+assert.equal(await readFile(local,"utf8"),before);
+await menu(["情绪","平静","音色","中文 (普通话)","御姐音色","语速","自定义数值","音调","-2 半音",
+  "音量","0.75","采样率","44100","比特率","256","声道","立体声","音频格式","MP3",
+  "语言增强","中文","字幕生成","开启","英文规范化","开启","保存配置","完成并退出"]);
+const expected={emotion:"calm",voice_id:"female-yujie",speed:0.87,pitch:-2,volume:0.75,sample_rate:44100,
+  bitrate:256000,channel:"stereo",audio_format:"mp3",language_boost:"Chinese",subtitle_enable:true,english_normalization:true};
+assert.deepEqual(JSON.parse(await readFile(local,"utf8")),expected);
+assert.equal(requests,12);
+await menu(["保存配置","生成语音"]);
+assert.equal(requests,12);
+const lastOpened=opened;
+await menu(["保存配置","生成语音"],true);
+assert.equal(requests,13);
+assert.deepEqual(input,{...expected,text:"测试语音"});
+assert.equal(opened,lastOpened);
+await unlink(msg.split("\n")[0].split(" ").at(-1));
+console.log("PASS ttsconfig 12 fields, discard, save only, decline and confirm, manual playback");
 await unlink(library);
 console.log("PASS 80 voices, aliases, ambiguous names, /tts and SDK payload");
 await unlink(local);await unlink(template);
