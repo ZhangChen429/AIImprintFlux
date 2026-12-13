@@ -6,3 +6,11 @@ node_modules/
 !.env.example
 .venv/
 __pycache__/
+
+# Local renders, audio and build outputs
+/ark-gen.png
+/output/speech/
+/output/industrial_cube/*.log
+/output/industrial_cube/*.blend*
+/output/industrial_cube/*.png
+/output/industrial_cube/usd/

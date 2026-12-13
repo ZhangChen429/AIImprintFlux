@@ -59,7 +59,7 @@ try {
 
   const agentDir = path.join(workspace, '.pi-agent');
   fs.mkdirSync(agentDir, { recursive: true });
-  for (const [template, filename] of [['AGENTS.example.md', 'AGENTS.md'], ['settings.example.json', 'settings.json']]) {
+  for (const [template, filename] of [['AGENTS.example.md', 'AGENTS.md'], ['settings.example.json', 'settings.json'], ['minimax-tts.example.json', 'minimax-tts.json']]) {
     const destination = path.join(agentDir, filename);
     if (!fs.existsSync(destination)) fs.copyFileSync(path.join(workspace, 'config', template), destination, fs.constants.COPYFILE_EXCL);
   }
