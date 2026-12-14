@@ -147,3 +147,17 @@ SEED_AUDIO_API_KEY=你的方舟通用密钥
 在 Pi 中执行 `/reload` 后使用 `/seed-audio`，默认读取 [ECS 短稿](scripts/SeedAudio/ecs.txt)，目标约 20 秒，实际时长由模型决定。也可以输入 `/seed-audio 你的提示词`。首次生成需要确认，可能产生费用。相同提示词和模型参数复用本地 MP3，文件位于 `output/speech/seed-audio/`，不会自动播放。
 
 命令行运行 `node scripts/SeedAudio/generate.mjs --synthesize` 会直接授权一次缺失缓存的生成。去掉 `--synthesize` 只查缓存。[方舟音频生成 API](https://docs.volcengine.com/docs/ark/generate-audio-api?lang=zh)
+
+## 游戏音效 · Stable Audio Open 1.0
+
+使用 Node.js 的 Replicate SDK，复用 MiniMax 的 `.pi-agent/.env.replicate`。在 Pi 里运行 `/reload` 或重启加载扩展。
+
+- `/sfx check` 只查询固定版本，检查令牌和访问权限，不创建预测。
+- `/sfx` 打开提示词输入框，回车生成，Esc 取消。
+- `/sfx last` 显示最近的音效，不提交生成。点击播放、停止或打开文件夹。
+- `/sfx hover` 读取 `config/ui-hover.json`，保留原文件并从首个明显起音裁出 80 ms、峰值约 -20 dBFS 的单声道 WAV。
+- `/sfx soft glass chime, single note` 使用自定义英文提示词，默认请求 1 秒，保留模型实际输出。也可以在交互式 Pi 中用中文要求调用 `game_sfx` 工具，指定提示词和时长。
+
+- `/sfxconfig` 交互调整自定义时长和随机种子、通用步数和引导强度、悬停裁剪长度和峰值。保存到 `.pi-agent/game-sfx.json`，不生成，不计费。
+
+`/sfx` 生成命令和 `game_sfx` 工具直接提交 Replicate 付费任务，不再二次确认。文件保存在 `output/GameSFX/`。模型版本固定在 `scripts/GameSFX/generate.mjs`。离线测试命令为 `node --test scripts/GameSFX/sfx.test.mjs`。

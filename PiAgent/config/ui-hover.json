@@ -1,0 +1,14 @@
+{
+  "prompt": "A single very quiet game menu hover tick, a tiny clear glassy pluck with a soft attack and a crisp bright tip, immediate onset, very short 80 millisecond decay, dry isolated one-shot followed by silence.",
+  "negative_prompt": "mechanical mouse click, loud impact, harsh treble, long ringing, double click, repeated notes, reverb, echo, bass, music, drums, voice, background noise",
+  "seconds_start": 0,
+  "seconds_total": 1,
+  "cfg_scale": 6,
+  "steps": 100,
+  "seed": 428,
+  "sigma_max": 500,
+  "sigma_min": 0.03,
+  "batch_size": 1,
+  "sampler_type": "dpmpp-3m-sde",
+  "init_noise_level": 1
+}
