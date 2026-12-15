@@ -25,5 +25,4 @@ export default function (pi: ExtensionAPI) {
   // Only narrow chat choices. Preserve non-chat capabilities and built-in OAuth.
   const other = cached.filter((m:any)=>m.type && m.type!=="chat");
   pi.registerProvider("openai",{models:[...models,...other]});
-  pi.registerProvider("openai-codex",{models:[]});
 }

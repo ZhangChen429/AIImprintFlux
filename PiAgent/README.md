@@ -1,5 +1,13 @@
 # Pi Agent
 
+## 图片生成
+
+重启 `pi.cmd` 后在交互界面输入 `/image 水彩风格的山谷`。默认使用火山方舟 Agent Plan 的 Seedream 5.0 Flash。可用 `/image pro 描述` 或 `/image 5.5 描述` 切换，实际权限取决于套餐。沿用下方的 `ARK_API_KEY`，只访问套餐接口。详见[方舟视觉模型说明](https://docs.volcengine.com/docs/ark/agent-plan-personal-visual-models?lang=zh)。
+
+`/image openai 描述` 使用 OpenAI Images API 的 GPT Image 2，单独计费。需在本地 `.pi-agent/.env.openai` 写入 `OPENAI_API_KEY=你的密钥` 并重启。ChatGPT 对话登录由 `openai-codex` 管理。
+
+确认后才发送生图请求，图片保存在 `output/images/`。聊天模型通过 `/model` 选择，生图命令独立运行。
+
 ## 新用户入门：配置 API 密钥
 
 按需配置即可。用豆包等方舟模型时配置火山方舟，用 DeepSeek 官方模型时配置 DeepSeek，使用 MiniMax 语音合成时配置 Replicate。三项服务独立计费，密钥不能混用。

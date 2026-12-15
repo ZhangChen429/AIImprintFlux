@@ -15,6 +15,7 @@ function loadProviderKey(filename, variable) {
 }
 loadProviderKey('.env.deepseek', 'DEEPSEEK_API_KEY');
 loadProviderKey('.env.ark', 'ARK_API_KEY');
+loadProviderKey('.env.openai', 'OPENAI_API_KEY');
 
 const cli = path.join(workspace, 'node_modules', '@earendil-works', 'pi-coding-agent', 'dist', 'cli.js');
 try {

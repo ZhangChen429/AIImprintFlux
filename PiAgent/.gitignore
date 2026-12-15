@@ -23,4 +23,6 @@ __pycache__/
 !/.pi-agent/extensions/seed-audio.ts
 
 !/.pi-agent/extensions/game-sfx.ts
+!/.pi-agent/extensions/image.ts
+/output/images/
 /output/GameSFX/
