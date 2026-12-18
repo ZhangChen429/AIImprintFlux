@@ -26,6 +26,9 @@ try {
   if (!fs.existsSync(path.join(upstream, '.git'))) {
     run('git', ['submodule', 'update', '--init', '--recursive', '--', 'PiAgent/upstream']);
   }
+  if (!fs.existsSync(path.join(workspace, 'sculta', '.git'))) {
+    run('git', ['submodule', 'update', '--init', '--', 'PiAgent/sculta']);
+  }
   if (action === 'update') {
     const status = spawnSync('git', ['status', '--porcelain'], { cwd: upstream, encoding: 'utf8' });
     if (status.error) throw status.error;

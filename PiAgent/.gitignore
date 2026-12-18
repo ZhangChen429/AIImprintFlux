@@ -26,3 +26,5 @@ __pycache__/
 !/.pi-agent/extensions/image.ts
 /output/images/
 /output/GameSFX/
+!/.pi-agent/extensions/sculta.ts
+/output/Sculta/

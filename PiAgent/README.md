@@ -169,3 +169,12 @@ SEED_AUDIO_API_KEY=你的方舟通用密钥
 - `/sfxconfig` 交互调整自定义时长和随机种子、通用步数和引导强度、悬停裁剪长度和峰值。保存到 `.pi-agent/game-sfx.json`，不生成，不计费。
 
 `/sfx` 生成命令和 `game_sfx` 工具直接提交 Replicate 付费任务，不再二次确认。文件保存在 `output/GameSFX/`。模型版本固定在 `scripts/GameSFX/generate.mjs`。离线测试命令为 `node --test scripts/GameSFX/sfx.test.mjs`。
+
+## Sculta 三维建模
+
+在 Pi 里直接描述建模任务，例如“用 Sculta 做一个 120 × 80 × 6 毫米的底板，中心开直径 20 毫米的通孔，导出 GLB 和 PNG”。扩展按需启动子模块自带的 WASM MCP 服务，无需单独启动 Blender。导出 .blend 时需要本地 Blender，可用 BLENDER_BIN 指定路径。
+
+- `/sculta check` 检查连接及四个工具的注册情况。
+- `/sculta demo` 在独立场景里生成 GLB 和 PNG，不改变当前模型。
+- `sculta_eval`、`sculta_inspect`、`sculta_tx`、`sculta_export` 在同一会话中共享场景。退出、重载或中止正在执行的调用会清空临时场景。输出目录为 `PiAgent/output/Sculta`。
+- 在 PiAgent 目录执行 `node scripts/test-sculta.mjs` 可使用本机 Blender 做完整导出测试。
