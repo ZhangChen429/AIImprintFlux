@@ -47,3 +47,6 @@
 [submodule "bevy"]
 	path = bevy
 	url = https://github.com/bevyengine/bevy.git
+[submodule "WebGL"]
+	path = WebGL
+	url = https://github.com/ZhangChen429/ThreeJSFormScribe.git
