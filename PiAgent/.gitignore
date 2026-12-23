@@ -28,3 +28,7 @@ __pycache__/
 /output/GameSFX/
 !/.pi-agent/extensions/sculta.ts
 /output/Sculta/
+!/.pi-agent/extensions/topotopo.ts
+!/.pi-agent/extensions/chat-images.ts
+!/.pi-agent/keybindings.json
+/output/TopoTopo/

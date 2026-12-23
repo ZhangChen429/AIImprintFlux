@@ -29,6 +29,10 @@ try {
   if (!fs.existsSync(path.join(workspace, 'sculta', '.git'))) {
     run('git', ['submodule', 'update', '--init', '--', 'PiAgent/sculta']);
   }
+  const topo = path.join(workspace, 'topotopo');
+  if (!fs.existsSync(path.join(topo, '.git'))) {
+    run('git', ['submodule', 'update', '--init', '--', 'PiAgent/topotopo']);
+  }
   if (action === 'update') {
     const status = spawnSync('git', ['status', '--porcelain'], { cwd: upstream, encoding: 'utf8' });
     if (status.error) throw status.error;
@@ -46,6 +50,12 @@ try {
   }
 
   process.env.npm_config_cache = path.join(workspace, '.npm-cache');
+  const topoArgs = ['ci', '--omit=dev', '--ignore-scripts', '--no-audit', '--no-fund'];
+  if (process.platform === 'win32') {
+    run(process.env.ComSpec || 'cmd.exe', ['/d', '/s', '/c', 'npm.cmd ' + topoArgs.join(' ')], topo);
+  } else {
+    run('npm', topoArgs, topo);
+  }
   const packageFile = path.join(workspace, 'package.json');
   const installedConfig = JSON.parse(fs.readFileSync(packageFile, 'utf8'));
   const pinnedVersion = installedConfig.dependencies?.[sourcePackage.name];

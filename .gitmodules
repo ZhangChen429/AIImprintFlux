@@ -35,3 +35,15 @@
 [submodule "PiAgent/sculta"]
 	path = PiAgent/sculta
 	url = https://github.com/wrong-nebula/sculta.git
+[submodule "PiAgent/topotopo"]
+	path = PiAgent/topotopo
+	url = https://github.com/topotopo-dev/topotopo.git
+[submodule "MDL-SDK"]
+	path = MDL-SDK
+	url = https://github.com/NVIDIA/MDL-SDK.git
+[submodule "RoomBoundaryTrial"]
+	path = RoomBoundaryTrial
+	url = https://github.com/thatguywhodoestecheverysatnight/FloorPlanNet.git
+[submodule "bevy"]
+	path = bevy
+	url = https://github.com/bevyengine/bevy.git

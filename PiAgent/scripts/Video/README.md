@@ -8,7 +8,7 @@
 | /ecs-video preview | npm.cmd run video:ecs -- --preview | 只导出七张章节预览 |
 | /ecs-video synthesize | npm.cmd run video:ecs -- --synthesize | 用 Replicate 补齐缺失的配音，再导出视频。新生成的配音会计费 |
 
-首次运行若没有缓存，请先按项目 README 配置 .pi-agent/.env.replicate，再选择 synthesize。正常重渲染、预览和 AI 工具 render_ecs_video 都不会请求付费配音。输出在 output/video/ecs 下。ecs.mp4 已含中文字幕，ecs.srt 用于后期编辑，timeline.json 的时间单位为帧，assets 存放逐句音频。请保留 assets 目录，避免重复计费。渲染不会自动播放。
+首次运行若没有缓存，请先按项目 README 配置 .pi-agent/.env.replicate，再选择 synthesize。正常重渲染和预览都不会请求付费配音。输出在 output/video/ecs 下。ecs.mp4 已含中文字幕，ecs.srt 用于后期编辑，timeline.json 的时间单位为帧，assets 存放逐句音频。请保留 assets 目录，避免重复计费。渲染不会自动播放。
 
 ## 修改内容
 

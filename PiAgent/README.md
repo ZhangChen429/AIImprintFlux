@@ -1,5 +1,10 @@
 # Pi Agent
 
+## 在聊天中发送图片
+
+Windows 下用 Win+Shift+S 截图，回到 Pi 按 F6，看到 `[图片:…]` 后输入问题并回车。可连续粘贴多张。也可以输入 `/paste` 并回车插入截图，再回车发送。截图保存在系统临时目录。Alt+V 仍可用，Ctrl+V 可能被 Windows Terminal 拦截。
+本地文件用 `@"D:\图片\示例 1.png" 帮我分析这张图`，支持 PNG、JPEG、WebP 和 GIF，单张最大 32 MB。普通文件路径不会自动上传。
+
 ## 图片生成
 
 重启 `pi.cmd` 后在交互界面输入 `/image 水彩风格的山谷`。默认使用火山方舟 Agent Plan 的 Seedream 5.0 Flash。可用 `/image pro 描述` 或 `/image 5.5 描述` 切换，实际权限取决于套餐。沿用下方的 `ARK_API_KEY`，只访问套餐接口。详见[方舟视觉模型说明](https://docs.volcengine.com/docs/ark/agent-plan-personal-visual-models?lang=zh)。
@@ -178,3 +183,12 @@ SEED_AUDIO_API_KEY=你的方舟通用密钥
 - `/sculta demo` 在独立场景里生成 GLB 和 PNG，不改变当前模型。
 - `sculta_eval`、`sculta_inspect`、`sculta_tx`、`sculta_export` 在同一会话中共享场景。退出、重载或中止正在执行的调用会清空临时场景。输出目录为 `PiAgent/output/Sculta`。
 - 在 PiAgent 目录执行 `node scripts/test-sculta.mjs` 可使用本机 Blender 做完整导出测试。
+
+## TopoTopo 程序化建模
+
+使用 Node.js 22.18 或更新版本。首次安装运行 `setup.cmd`，它会初始化 `topotopo` 子模块并按其锁文件安装运行依赖。已有 Pi 环境也可在 PiAgent 目录执行 `git submodule update --init -- topotopo` 和 `npm ci --prefix topotopo --omit=dev --ignore-scripts`。首次调用时扩展会按需启动子模块的 MCP 服务。
+
+- 在已运行的 Pi 中执行 `/reload`。用 `/topotopo check` 检查连接，`/topotopo demo` 生成独立节点图、GLB 和 PNG。
+- 例如“用 TopoTopo 创建一组等距立柱，保留独立构件名，检查拓扑并导出 GLB 和俯视图”。
+- 工作目录为 `PiAgent/output/TopoTopo`，素材放入 `inputs/`，节点图保存在 `graphs/`，成品默认放在 `exports/`。节点图在会话结束后仍保留。项目输出不加入版本控制。
+- 见 [工具用法](.pi/skills/topotopo/SKILL.md)。在 PiAgent 目录运行 `node scripts/test-topotopo.mjs` 可检查九个工具以及 Sculta 共存情况。

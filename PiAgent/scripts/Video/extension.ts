@@ -1,5 +1,4 @@
 import type {ExtensionAPI,ExtensionContext} from "@earendil-works/pi-coding-agent";
-import {Type} from "typebox";
 import {spawn} from "node:child_process";
 import {join} from "node:path";
 import {pathToFileURL} from "node:url";
@@ -9,7 +8,7 @@ const root=process.env.PI_CODING_AGENT_DIR ? join(process.env.PI_CODING_AGENT_DI
 const directory=(doubao:boolean)=>join(root,"output","video",doubao?"ecs-doubao":"ecs");
 let active:ReturnType<typeof spawn>|undefined;
 
-async function render(ctx:ExtensionContext,preview:boolean,allowPaid:boolean,doubao:boolean,signal?:AbortSignal) {
+async function render(ctx:ExtensionContext,preview:boolean,allowPaid:boolean,doubao:boolean) {
   if (active) throw Error("已有视频任务正在运行。");
   const args=["--disable-warning=MODULE_TYPELESS_PACKAGE_JSON",join("scripts","Video","render.mjs")];
   const output=directory(doubao);
@@ -19,7 +18,7 @@ async function render(ctx:ExtensionContext,preview:boolean,allowPaid:boolean,dou
   ctx.ui.setStatus("ecs-video","ECS · 准备音频");
   try {
     await new Promise<void>((resolve,reject)=>{
-      const child=spawn(process.execPath,args,{cwd:root,windowsHide:true,signal,stdio:["ignore","pipe","pipe"]});
+      const child=spawn(process.execPath,args,{cwd:root,windowsHide:true,stdio:["ignore","pipe","pipe"]});
       active=child;
       let errors="";
       child.stdout.setEncoding("utf8").on("data",(chunk:string)=>{
@@ -56,15 +55,6 @@ export default function (pi:ExtensionAPI) {
         const path=await render(ctx,mode==="preview",mode==="synthesize",doubao);
         ctx.ui.notify(hyperlink("打开输出目录",pathToFileURL(directory(doubao)).href)+"  "+path,"info");
       }catch(e){ctx.ui.notify(e instanceof Error?e.message:"渲染失败","error");}
-    }
-  });
-  pi.registerTool({
-    name:"render_ecs_video",label:"Remotion · ECS 科普",
-    description:"用户要求制作或预览月球车 ECS 科普 Demo 时使用。只使用已有 MiniMax 或豆包播客配音缓存，不发起付费请求。",
-    parameters:Type.Object({doubao:Type.Optional(Type.Boolean()),preview:Type.Optional(Type.Boolean())}),
-    async execute(_id,args,signal,_update,ctx){
-      const file=await render(ctx,!!args.preview,false,!!args.doubao,signal);
-      return {content:[{type:"text",text:"ECS 输出已保存到 "+file}],details:{file}};
     }
   });
 }
