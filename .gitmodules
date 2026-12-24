@@ -50,3 +50,6 @@
 [submodule "WebGL"]
 	path = WebGL
 	url = https://github.com/ZhangChen429/ThreeJSFormScribe.git
+[submodule "PiAgent/PiComic"]
+	path = PiAgent/PiComic
+	url = https://github.com/ZhangChen429/PiComic.git
