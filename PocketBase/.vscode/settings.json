@@ -1,0 +1,25 @@
+{
+  "taskexplorer.enableExplorerView": true,
+  "taskexplorer.enableSideBar": true,
+  "taskexplorer.enabledTasks": {
+    "workspace": true,
+    "powershell": false,
+    "npm": false,
+    "tsc": false
+  },
+  "taskexplorer.groupWithSeparator": true,
+  "taskexplorer.groupSeparator": "-",
+  "taskexplorer.excludeGitSubModules": true,
+  "taskexplorer.showHiddenWsTasks": false,
+  "search.exclude": {
+    "**/frontend/ThirdParty/FormCroe/**": true,
+    "**/frontend/dist/**": true,
+    "**/data/**": true,
+    "**/bin/**": true
+  },
+  "files.watcherExclude": {
+    "**/frontend/ThirdParty/FormCroe/**": true,
+    "**/data/pb_data/**": true,
+    "**/frontend/dist/**": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Go 三维工作台 · 调试 8093",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "debugAdapter": "dlv-dap",
+      "program": "${workspaceFolder}/backend",
+      "cwd": "${workspaceFolder}",
+      "output": "${workspaceFolder}/bin/vscode-debug.exe",
+      "buildFlags": "-tags=vscodedebug",
+      "outputMode": "remote",
+      "preLaunchTask": "准备 Go 调试环境",
+      "serverReadyAction": {
+        "pattern": "(http://127\\.0\\.0\\.1:8093)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    },
+    {
+      "name": "浏览器 · 三维工作台 8092",
+      "type": "msedge",
+      "request": "launch",
+      "preLaunchTask": "项目-启动服务 8092",
+      "url": "http://127.0.0.1:8092/",
+      "webRoot": "${workspaceFolder}/frontend"
+    }
+  ]
+}
