@@ -32,3 +32,4 @@ __pycache__/
 !/.pi-agent/extensions/chat-images.ts
 !/.pi-agent/keybindings.json
 /output/TopoTopo/
+/output/Nano/

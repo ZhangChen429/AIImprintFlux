@@ -3,11 +3,17 @@ import {dirname} from "node:path";
 import {getOsc8LinkAtColumn,stripTerminalSequences,Text} from "@earendil-works/pi-tui";
 import childProcess from "node:child_process";
 import {syncBuiltinESMExports} from "node:module";
-let opened,play,stop,kills=0;
+let opened,openedFolder,play,stop,kills=0;
 const originalExecFile=childProcess.execFile;
 childProcess.execFile=(exe,args,options,cb)=>{
-  assert.equal(exe,process.execPath);
   assert.equal(options.windowsHide,true);
+  if(exe==="explorer.exe"){
+    assert.equal(process.platform,"win32");
+    assert.equal(args.length,1);
+    openedFolder=args[0];
+    return;
+  }
+  assert.equal(exe,process.execPath);
   assert.equal(args[0],join(dir,"scripts","MinMaxSpeech","play-speech.mjs"));
   opened=args[1];
   return {kill(){kills++;}};
@@ -90,7 +96,11 @@ mouse("click",12);
 assert.equal(kills,2);
 other.handleMouse({type:"click",x:12,y:0,width:100,button:"left"});
 assert.equal(kills,3);
-assert.equal(mouse("click",30),undefined);
+if(process.platform==="win32"){
+  assert.equal(mouse("click",24).handled,true);
+  assert.equal(openedFolder,dirname(saved));
+}else assert.equal(mouse("click",24),undefined);
+assert.equal(mouse("click",50),undefined);
 console.log("PASS mouse play + stop");
 syncBuiltinESMExports();
 await unlink(old);

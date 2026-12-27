@@ -49,7 +49,7 @@ export default function (pi: ExtensionAPI) {
     pi.registerCommand("paste", { ...paste, handler: (_args, ctx) => pasteScreenshot(ctx) });
   }
   pi.on("input", async (event, ctx) => {
-    if (event.source !== "interactive") return;
+    if (event.source !== "interactive" || /^\/image(?:\s|$)/.test(event.text.trimStart())) return;
     const paths: string[] = [];
     const text = event.text.replace(attachments, (match, quoted, plain, id) => {
       paths.push(id ? clipPath(id) : resolve(ctx.cwd, quoted || plain || match));

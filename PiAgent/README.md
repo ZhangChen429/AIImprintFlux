@@ -7,11 +7,37 @@ Windows 下用 Win+Shift+S 截图，回到 Pi 按 F6，看到 `[图片:…]` 后
 
 ## 图片生成
 
-重启 `pi.cmd` 后在交互界面输入 `/image 水彩风格的山谷`。默认使用火山方舟 Agent Plan 的 Seedream 5.0 Flash。可用 `/image pro 描述` 或 `/image 5.5 描述` 切换，实际权限取决于套餐。沿用下方的 `ARK_API_KEY`，只访问套餐接口。详见[方舟视觉模型说明](https://docs.volcengine.com/docs/ark/agent-plan-personal-visual-models?lang=zh)。
+输入 `/image` 并回车，选择生图服务。选豆包后，继续选择 `/flash`、`/pro` 或 `/5.5`。Pi 会在输入框填好命令，追加描述并回车，确认费用后生成。Esc 取消。直接写 `/image 描述` 也会先询问服务商。
 
-`/image openai 描述` 使用 OpenAI Images API 的 GPT Image 2，单独计费。需在本地 `.pi-agent/.env.openai` 写入 `OPENAI_API_KEY=你的密钥` 并重启。ChatGPT 对话登录由 `openai-codex` 管理。
+| 快捷命令 | 模型 | 计费与凭证 |
+| --- | --- | --- |
+| `/image /flash` | Seedream 5.0 Flash | 火山方舟 ARK_API_KEY |
+| `/image /pro` | Seedream 5.0 Pro | 火山方舟 ARK_API_KEY |
+| `/image /5.5` | Seedream 5.5 | 火山方舟 ARK_API_KEY |
+| `/image /mama` | Galverse Mama V2 | Replicate REPLICATE_API_TOKEN |
+| `/image /nano` | Google Nano Banana 2.1 | Replicate REPLICATE_API_TOKEN |
+| `/image /openai` | GPT Image 2 | OpenAI OPENAI_API_KEY |
 
-确认后才发送生图请求，图片保存在 `output/images/`。聊天模型通过 `/model` 选择，生图命令独立运行。
+服务之间不会自动切换。聊天模型仍通过 `/model` 选择。OpenAI 密钥放在 `.pi-agent/.env.openai`。豆包权限取决于[方舟套餐](https://docs.volcengine.com/docs/ark/agent-plan-personal-visual-models?lang=zh)。
+
+生成后在 Pi 全屏模式双击保存路径打开所在文件夹。豆包和 OpenAI 保存至 `output/images/`，Nano 保存至 `output/Nano/`。
+
+### Galverse Mama V2 动漫生图
+
+    /image /mama 9:16 adult swordswoman, silver hair, black armor, retro anime, cyan background
+    /image /mama 2:3 @"D:\素材\角色.png" retro anime, ink outlines, cel shading
+
+默认 1024×1024，支持 1:1、9:16、16:9、2:3 和 3:2。可用 F6 添加一张图生图输入。每次确认后通过 Replicate 生成一张，保留模型默认颗粒和水印设置，保存至 `output/Mama/`。自然语言请说“用 Mama 生图”，工具名 mama_image。
+
+### Nano 参考图
+
+    /image /nano 9:16 2K 黑白漫画墨线，青色几何背景，未来女剑士
+    /image /nano 9:16 @"D:\素材\角色.png" @"D:\素材\风格.png" 保留图一角色，采用图二的排线与配色
+
+选好 Nano 后可按 F6 插入截图，确认后才上传。最多 14 张 PNG、JPEG、WebP，每张最多 32 MB。默认 2K，支持 1K、2K、4K。纯文字默认 9:16，有参考图默认跟随原图。关闭联网搜索，输出 PNG。自然语言请明确说“用 Nano 生图”，工具名 nano_image。需要交互确认，取消不会提交。若中途断开，请先查看 https://replicate.com/predictions 避免重复扣费。
+
+离线检查用 node scripts/Tset/test-nano.mjs。
+
 
 ## 新用户入门：配置 API 密钥
 

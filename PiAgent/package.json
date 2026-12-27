@@ -10,7 +10,7 @@
     "video:ecs": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/Video/render.mjs"
   },
   "dependencies": {
-    "@earendil-works/pi-coding-agent": "1.4.0",
+    "@earendil-works/pi-coding-agent": "1.11.0",
     "@remotion/bundler": "4.0.549",
     "@remotion/renderer": "4.0.549",
     "node-web-audio-api": "2.3.0",
