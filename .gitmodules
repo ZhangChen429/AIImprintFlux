@@ -48,8 +48,11 @@
 	path = bevy
 	url = https://github.com/bevyengine/bevy.git
 [submodule "WebGL"]
-	path = WebGL
+	path = PocketBase/frontend
 	url = https://github.com/ZhangChen429/ThreeJSFormScribe.git
 [submodule "PiAgent/PiComic"]
 	path = PiAgent/PiComic
 	url = https://github.com/ZhangChen429/PiComic.git
+[submodule "pocketbase"]
+	path = PocketBase/upstream
+	url = https://github.com/pocketbase/pocketbase.git
