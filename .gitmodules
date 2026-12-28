@@ -47,9 +47,9 @@
 [submodule "bevy"]
 	path = bevy
 	url = https://github.com/bevyengine/bevy.git
-[submodule "WebGL"]
-	path = WebGL
-	url = https://github.com/ZhangChen429/ThreeJSFormScribe.git
 [submodule "PiAgent/PiComic"]
 	path = PiAgent/PiComic
 	url = https://github.com/ZhangChen429/PiComic.git
+[submodule "PocketBaseApp"]
+	path = PocketBase
+	url = https://github.com/ZhangChen429/PocketBase.git
