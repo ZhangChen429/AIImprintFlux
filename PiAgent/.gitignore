@@ -33,3 +33,5 @@ __pycache__/
 !/.pi-agent/keybindings.json
 /output/TopoTopo/
 /output/Nano/
+!/.pi-agent/extensions/mapsynth.ts
+/output/MapSynth/

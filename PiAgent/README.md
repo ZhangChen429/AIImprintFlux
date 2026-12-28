@@ -218,3 +218,13 @@ SEED_AUDIO_API_KEY=你的方舟通用密钥
 - 例如“用 TopoTopo 创建一组等距立柱，保留独立构件名，检查拓扑并导出 GLB 和俯视图”。
 - 工作目录为 `PiAgent/output/TopoTopo`，素材放入 `inputs/`，节点图保存在 `graphs/`，成品默认放在 `exports/`。节点图在会话结束后仍保留。项目输出不加入版本控制。
 - 见 [工具用法](.pi/skills/topotopo/SKILL.md)。在 PiAgent 目录运行 `node scripts/test-topotopo.mjs` 可检查九个工具以及 Sculta 共存情况。
+
+## MapSynth 材质生成工具包
+
+输入 `/MapSynth` 查看用法，或输入 `/MapSynth 生成 4K 锈钢，种子 17` 让 Pi 调用材质工具。小写 `/mapsynth` 同样可用。
+
+在 Pi 里说“生成一块锈迹斑驳的钢板，先看 512 预览”或“用种子 17、锈蚀强度 0.5 输出 4K 锈钢”。工具在本机 CPU 上运行，首次构建需要 Rust 1.95+、Cargo 和相应的本机链接工具。已有会话可通过 `/reload` 加载扩展。
+
+- `/mapsynth check` 检查子模块并编译工具，`/mapsynth demo` 生成 512 像素锈钢示例。
+- `mapsynth_generate` 支持锈钢、树皮、岩石、森林地面、泥地落叶。每次写入 `output/MapSynth` 下的新目录，含参数、五张贴图、预览图。
+- 在 PiAgent 下运行 `node scripts/test-mapsynth.mjs` 测试全部材质。见 [技能说明](.pi/skills/mapsynth/SKILL.md) 和 [构建说明](tools/mapsynth-kit/README.md)。

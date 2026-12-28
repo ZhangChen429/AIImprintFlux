@@ -29,6 +29,9 @@ try {
   if (!fs.existsSync(path.join(workspace, 'sculta', '.git'))) {
     run('git', ['submodule', 'update', '--init', '--', 'PiAgent/sculta']);
   }
+  if (!fs.existsSync(path.join(workspace, 'mapsynth', '.git'))) {
+    run('git', ['submodule', 'update', '--init', '--', 'PiAgent/mapsynth']);
+  }
   const topo = path.join(workspace, 'topotopo');
   if (!fs.existsSync(path.join(topo, '.git'))) {
     run('git', ['submodule', 'update', '--init', '--', 'PiAgent/topotopo']);

@@ -50,6 +50,21 @@
 [submodule "PiAgent/PiComic"]
 	path = PiAgent/PiComic
 	url = https://github.com/ZhangChen429/PiComic.git
+[submodule "Sculta"]
+	path = Sculta
+	url = https://github.com/wrong-nebula/sculta.git
 [submodule "PocketBaseApp"]
 	path = PocketBase
 	url = https://github.com/ZhangChen429/PocketBase.git
+[submodule "MapSynth"]
+	path = PiAgent/mapsynth
+	url = https://github.com/xirtus/Mapsynth.git
+[submodule "OpenUI"]
+	path = OpenUI
+	url = https://github.com/thesysdev/openui.git
+[submodule "A2UI"]
+	path = A2UI
+	url = https://github.com/a2ui-project/a2ui.git
+[submodule "orca"]
+	path = orca
+	url = https://github.com/stablyai/orca.git

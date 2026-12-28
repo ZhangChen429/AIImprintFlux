@@ -1,0 +1,17 @@
+[package]
+name = "mapsynth-kit"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+mapsynth = { path = "../../mapsynth" }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
+
+[[bin]]
+name = "mapsynth-kit"
+path = "main.rs"
+
+[[bin]]
+name = "bark_preview"
+path = "bark_preview.rs"
