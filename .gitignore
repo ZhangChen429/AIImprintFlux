@@ -36,8 +36,6 @@ AIProject/outputs/
 
 # Local third-party checkouts
 /PiAgent/LibreCAD/
-/PiAgent/Open3D/
-/PiAgent/trimesh/
 
 # Generated images and textures
 /PiAgent/output/Mama/

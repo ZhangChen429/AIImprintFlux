@@ -72,3 +72,9 @@
 [submodule "PiAgent/FigCraft"]
 	path = PiAgent/FigCraft
 	url = https://github.com/open-pencil/open-pencil.git
+[submodule "PiAgent/Open3D"]
+	path = PiAgent/Open3D
+	url = https://github.com/isl-org/Open3D.git
+[submodule "PiAgent/trimesh"]
+	path = PiAgent/trimesh
+	url = https://github.com/mikedh/trimesh.git
