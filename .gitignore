@@ -28,3 +28,26 @@ AIProject/outputs/
 
 # Local verification files
 .verification/
+/wall-lab
+/USDRobat
+/REAProject
+/geometry-demo
+/PiAgent/LibreCAD-build/
+
+# Local third-party checkouts
+/PiAgent/LibreCAD/
+/PiAgent/Open3D/
+/PiAgent/trimesh/
+
+# Generated images and textures
+/PiAgent/output/Mama/
+/PiAgent/output/NeonStorm/PBR/
+/PiAgent/output/NeonStorm/*.png
+
+# Built examples and previews
+/examples/a2ui-tank/index.html
+/examples/a2ui-tank/preview.png
+/examples/sculta-mounting-plate/plate.blend
+/examples/sculta-mounting-plate/plate.glb
+/examples/sculta-mounting-plate/plate.png
+/examples/sculta-mounting-plate/plate.step

@@ -1,0 +1,15 @@
+{
+  "version":"1.0",
+  "createSurface":{
+    "surfaceId":"tank-monitor",
+    "catalogId":"https://imprintflux.example/catalog/tanks/v1",
+    "components":[
+      {"id":"root","component":"Dashboard","children":["equipment","meter","trend","controls"]},
+      {"id":"equipment","component":"Tank","level":{"@path":"/level"}},
+      {"id":"meter","component":"Metrics","level":{"@path":"/level"}},
+      {"id":"trend","component":"Trend","level":{"@path":"/level"}},
+      {"id":"controls","component":"Simulator","level":{"@path":"/level"}}
+    ],
+    "dataModel":{"index":0,"level":76.8,"hours":24}
+  }
+}
