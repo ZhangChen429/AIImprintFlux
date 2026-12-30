@@ -68,3 +68,6 @@
 [submodule "orca"]
 	path = orca
 	url = https://github.com/stablyai/orca.git
+[submodule "PiAgent/FigCraft"]
+	path = PiAgent/FigCraft
+	url = https://github.com/open-pencil/open-pencil.git
