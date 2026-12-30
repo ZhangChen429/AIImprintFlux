@@ -67,7 +67,8 @@
 	url = https://github.com/a2ui-project/a2ui.git
 [submodule "orca"]
 	path = orca
-	url = https://github.com/stablyai/orca.git
+	url = https://github.com/ZhangChen429/orca.git
+	branch = host-launchers
 [submodule "PiAgent/FigCraft"]
 	path = PiAgent/FigCraft
 	url = https://github.com/open-pencil/open-pencil.git
